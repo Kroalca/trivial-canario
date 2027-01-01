@@ -1,0 +1,6 @@
+.claude/
+node_modules/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/*.cache.json
+.impeccable/config.local.json

@@ -1,0 +1,1 @@
+{"type":"module","private":true,"name":"mano-a-mano","scripts":{"test":"node --test tests/*.test.js"}}
