@@ -1,7 +1,7 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
-// La mayoría son de videojuegos; Pokémon y anime van en menor cantidad.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
+// Mostly video games; Pokémon and anime are kept to a smaller share.
 export default {
-  facil: [
+  easy: [
     ['¿Cómo se llama el hermano de Mario?', ['Luigi', 'Wario', 'Toad', 'Yoshi'], 'Viste de verde y es más alto que Mario.'],
     ['¿Qué empresa fabrica la PlayStation?', ['Sony', 'Nintendo', 'Microsoft', 'Sega'], 'La primera salió en Japón en diciembre de 1994.'],
     ['¿Qué animal es Sonic?', ['Un erizo', 'Un zorro', 'Un gato', 'Un topo'], 'Su amigo Tails es el zorro, y tiene dos colas.'],
@@ -23,7 +23,7 @@ export default {
     ['¿Qué Pokémon habla y va con el Team Rocket?', ['Meowth', 'Psyduck', 'Jigglypuff', 'Gengar'], 'Sus compañeros son Jessie y James.'],
     ['¿Cuántos años tiene Shin-chan?', ['5', '3', '8', '10'], 'Su perro se llama Nevado.'],
   ],
-  media: [
+  medium: [
     ['¿Cómo se llama el héroe de «The Legend of Zelda»?', ['Link', 'Zelda', 'Ganon', 'Epona'], 'Mucha gente cree que Zelda es él, pero Zelda es la princesa.'],
     ['¿En qué ciudad transcurre «GTA V»?', ['Los Santos', 'Liberty City', 'Vice City', 'San Fierro'], 'Está inspirada en Los Ángeles.'],
     ['¿Quién creó a Mario?', ['Shigeru Miyamoto', 'Hideo Kojima', 'Satoshi Tajiri', 'Akira Toriyama'], 'También creó «Donkey Kong» y «The Legend of Zelda».'],
@@ -45,7 +45,7 @@ export default {
     ['¿En qué evoluciona Magikarp?', ['Gyarados', 'Dragonite', 'Lapras', 'Seadra'], 'Pasa de ser casi inútil a ser temible.'],
     ['¿Qué objeto es la clave de «Death Note»?', ['Un cuaderno', 'Una espada', 'Un anillo', 'Una máscara'], 'Quien tiene su nombre escrito en él, muere.'],
   ],
-  dificil: [
+  hard: [
     ['¿Qué juego de Atari de 1972 imitaba una partida de tenis de mesa?', ['Pong', 'Breakout', 'Asteroids', 'Space Invaders'], 'Fue el primer gran éxito de las máquinas recreativas.'],
     ['¿Quién creó la saga «Metal Gear»?', ['Hideo Kojima', 'Shinji Mikami', 'Yu Suzuki', 'Hidetaka Miyazaki'], 'Más tarde hizo «Death Stranding».'],
     ['¿Qué nombre tenía Mario en la recreativa de «Donkey Kong»?', ['Jumpman', 'Plumber', 'Mr. Jump', 'Red Man'], 'Era 1981 y todavía era carpintero, no fontanero.'],

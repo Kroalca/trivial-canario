@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿Cuál es el planeta más cercano al Sol?', ['Mercurio', 'Venus', 'Marte', 'La Tierra'], 'Un año en Mercurio dura solo 88 días.'],
     ['¿Qué planeta se conoce como «el planeta rojo»?', ['Marte', 'Júpiter', 'Saturno', 'Venus'], 'El color se debe al óxido de hierro del suelo.'],
     ['¿Cuántas patas tiene una araña?', ['8', '6', '10', '12'], 'Por eso no es un insecto: los insectos tienen seis.'],
@@ -27,7 +27,7 @@ export default {
     ['¿En qué se convierte una oruga?', ['En mariposa', 'En abeja', 'En araña', 'En lombriz'], 'Antes pasa por la fase de crisálida.'],
     ['¿Qué gas toman del aire las plantas para hacer la fotosíntesis?', ['Dióxido de carbono', 'Nitrógeno', 'Helio', 'Hidrógeno'], 'A cambio sueltan oxígeno.'],
   ],
-  media: [
+  medium: [
     ['¿En qué isla está el Gran Telescopio Canarias?', ['La Palma', 'Tenerife', 'El Hierro', 'Gran Canaria'], 'Su espejo mide 10,4 metros de diámetro.'],
     ['¿En qué isla vive el lagarto gigante Gallotia simonyi?', ['El Hierro', 'La Graciosa', 'Lanzarote', 'Fuerteventura'], 'Se creía extinguido hasta que se redescubrió en los años setenta.'],
     ['¿Cuál es el planeta más grande del sistema solar?', ['Júpiter', 'Saturno', 'Neptuno', 'Urano'], 'Dentro cabrían más de mil Tierras.'],
@@ -54,7 +54,7 @@ export default {
     ['¿Cuál es el mineral natural más duro en la escala de Mohs?', ['El diamante', 'El cuarzo', 'El topacio', 'El corindón'], 'Es carbono puro, como el grafito de los lápices.'],
     ['¿Qué científica ganó dos premios Nobel?', ['Marie Curie', 'Rosalind Franklin', 'Margarita Salas', 'Ada Lovelace'], 'Uno fue de Física y otro de Química.'],
   ],
-  dificil: [
+  hard: [
     ['¿Qué estudió Ramón y Cajal para ganar el Nobel?', ['El sistema nervioso', 'La penicilina', 'La radiactividad', 'El ADN'], 'Lo ganó en 1906, compartido con Camillo Golgi.'],
     ['¿Qué español ganó el Nobel de Medicina en 1959?', ['Severo Ochoa', 'Gregorio Marañón', 'Ramón y Cajal', 'Margarita Salas'], 'Nació en Luarca, Asturias.'],
     ['¿Cuál es el metal más abundante de la corteza terrestre?', ['El aluminio', 'El hierro', 'El cobre', 'El calcio'], 'Forma alrededor del 8 % de la corteza.'],

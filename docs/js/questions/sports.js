@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿En qué país ganó España el Mundial de 2010?', ['Sudáfrica', 'Brasil', 'Alemania', 'Rusia'], 'Fue el primer Mundial que ganó la selección masculina.'],
     ['¿Quién marcó el gol de la final del Mundial 2010?', ['Andrés Iniesta', 'David Villa', 'Fernando Torres', 'Xavi Hernández'], 'Fue en el minuto 116, en la prórroga contra Países Bajos.'],
     ['¿Cuántos jugadores de un equipo empiezan un partido de fútbol?', ['11', '10', '9', '12'], 'Eso incluye al portero.'],
@@ -27,7 +27,7 @@ export default {
     ['¿En qué deporte compite Marc Márquez?', ['Motociclismo', 'Fórmula 1', 'Ciclismo', 'Rallies'], 'Su hermano Álex también es piloto.'],
     ['¿Cada cuántos años se juega el Mundial de fútbol?', ['4', '2', '3', '5'], 'La Eurocopa se juega con la misma frecuencia, en años distintos.'],
   ],
-  media: [
+  medium: [
     ['¿Qué equipo juega en el Heliodoro Rodríguez López?', ['CD Tenerife', 'UD Las Palmas', 'CD Mensajero', 'UD Lanzarote'], 'Está en Santa Cruz de Tenerife.'],
     ['¿De qué isla es David Silva?', ['Gran Canaria', 'Tenerife', 'Lanzarote', 'Fuerteventura'], 'Nació en Arguineguín y ganó un Mundial y dos Eurocopas.'],
     ['¿Qué tinerfeño fue campeón del mundo con España en 2010?', ['Pedro Rodríguez', 'Juan Carlos Valerón', 'Ayoze Pérez', 'Vitolo'], 'Fue titular en la final contra Países Bajos.'],
@@ -54,7 +54,7 @@ export default {
     ['¿En qué deporte fue campeona olímpica Carolina Marín?', ['Bádminton', 'Tenis de mesa', 'Judo', 'Taekwondo'], 'Ganó el oro en Río 2016. Es de Huelva.'],
     ['¿A qué selección le marcó Maradona el gol de «la mano de Dios»?', ['Inglaterra', 'Alemania', 'Bélgica', 'Italia'], 'En ese mismo partido de 1986 marcó también «el gol del siglo».'],
   ],
-  dificil: [
+  hard: [
     ['¿A qué selección ganó España la final de la Eurocopa de 1964?', ['Unión Soviética', 'Italia', 'Hungría', 'Dinamarca'], 'Marcelino marcó de cabeza el 2-1 en el Bernabéu.'],
     ['¿Cuál es el mejor puesto de la UD Las Palmas en Primera División?', ['Segundo', 'Primero', 'Tercero', 'Quinto'], 'Fue subcampeona de Liga en la temporada 1968-69.'],
     ['¿Ante qué equipo perdió el Real Madrid dos Ligas seguidas en la última jornada, en 1992 y 1993?', ['CD Tenerife', 'FC Barcelona', 'Valencia', 'Deportivo de La Coruña'], 'Las dos veces el campeón fue el Barcelona de Cruyff.'],

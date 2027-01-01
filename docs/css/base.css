@@ -2,23 +2,23 @@
 @font-face { font-family: Asap; font-weight: 400 700; font-display: swap; src: url("../fonts/asap-latin.woff2") format("woff2"); }
 
 :root {
-  --mesa: #0d4a94;
-  --mesa-honda: #093871;
-  --mesa-clara: #cfe2fb;
-  --tinta: #14213d;
-  --tinta-suave: #46546f;
-  --marco: #1d5fb8;
-  /* En la mesa, el amarillo solo significa puntos o la acción principal. */
-  --oro: #f7be16;
-  --rojo: #cf2a2a;
-  --verde: #1b7f45;
-  --azul: #2a73d0;
-  --titulo: Sansita, Georgia, serif;
-  --texto: Asap, system-ui, sans-serif;
-  --salida: cubic-bezier(.16, 1, .3, 1);
+  --table: #0d4a94;
+  --table-deep: #093871;
+  --table-light: #cfe2fb;
+  --ink: #14213d;
+  --ink-soft: #46546f;
+  --frame: #1d5fb8;
+  /* On the table, yellow only ever means points or the main action. */
+  --gold: #f7be16;
+  --red: #cf2a2a;
+  --green: #1b7f45;
+  --blue: #2a73d0;
+  --font-display: Sansita, Georgia, serif;
+  --font-body: Asap, system-ui, sans-serif;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
   color-scheme: light;
-  accent-color: var(--oro);
-  scrollbar-color: var(--mesa-clara) var(--mesa-honda);
+  accent-color: var(--gold);
+  scrollbar-color: var(--table-light) var(--table-deep);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -28,9 +28,9 @@ ul, ol { padding: 0; list-style: none; }
 
 body {
   min-height: 100dvh;
-  background: var(--mesa);
+  background: var(--table);
   color: #fff;
-  font: 400 1.125rem/1.45 var(--texto);
+  font: 400 1.125rem/1.45 var(--font-body);
   -webkit-tap-highlight-color: transparent;
 }
 main {
@@ -42,32 +42,32 @@ main {
   display: flex;
   flex-direction: column;
 }
-h1, h2 { font-family: var(--titulo); font-weight: 700; line-height: 1.05; text-wrap: balance; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; line-height: 1.05; text-wrap: balance; }
 h1:focus { outline: none; }
-::selection { background: var(--oro); color: var(--tinta); }
+::selection { background: var(--gold); color: var(--ink); }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; touch-action: manipulation; }
 button:disabled { cursor: default; }
 :focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.naipe :focus-visible, dialog :focus-visible { outline-color: var(--tinta); }
+.playing-card :focus-visible, dialog :focus-visible { outline-color: var(--ink); }
 
-.solo-lector { position: absolute; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sr-only { position: absolute; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-.boton-oro, .boton-claro, .boton-rojo {
+.button-gold, .button-light, .button-red {
   min-height: 3.25rem;
   padding: .6rem 1.5rem;
   border: 0;
   border-radius: .75rem;
   font-weight: 700;
-  transition: background-color .15s, transform .15s var(--salida);
+  transition: background-color .15s, transform .15s var(--ease-out);
 }
-.boton-oro { background: var(--oro); color: var(--tinta); font-size: 1.25rem; }
-.boton-oro:hover { background: #ffd04a; }
-.boton-claro { background: #fff; color: var(--tinta); }
-.boton-claro:hover { background: var(--mesa-clara); }
-.boton-rojo { background: var(--rojo); color: #fff; }
-.boton-rojo:hover { background: #b02020; }
-:is(.boton-oro, .boton-claro, .boton-rojo):active { transform: scale(.97); }
+.button-gold { background: var(--gold); color: var(--ink); font-size: 1.25rem; }
+.button-gold:hover { background: #ffd04a; }
+.button-light { background: #fff; color: var(--ink); }
+.button-light:hover { background: var(--table-light); }
+.button-red { background: var(--red); color: #fff; }
+.button-red:hover { background: #b02020; }
+:is(.button-gold, .button-light, .button-red):active { transform: scale(.97); }
 
 dialog {
   margin: auto;
@@ -76,13 +76,13 @@ dialog {
   border: 0;
   border-radius: 1rem;
   background: #fff;
-  color: var(--tinta);
+  color: var(--ink);
 }
 dialog::backdrop { background: rgb(5 25 54 / .7); }
 dialog p { margin-block: .5rem 1.5rem; }
 dialog form { display: flex; flex-wrap: wrap; gap: .75rem; }
 dialog button { flex: 1 1 auto; }
-dialog .boton-claro { background: var(--mesa-clara); }
+dialog .button-light { background: var(--table-light); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

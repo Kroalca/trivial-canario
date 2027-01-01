@@ -5,24 +5,24 @@ primary_target: "docs/index.html"
 related_targets: []
 ---
 
-# Mano a mano: la partida
+# Mano a mano: the game
 
-Scope: toda la app (portada, mano, pregunta, final). Mode: experience. Platform: web.
-Audience: familia canaria de varias edades con un solo dispositivo.
-Job: empezar en menos de un minuto y jugar por turnos hasta un ganador.
-Constraints: estático, sin backend, textos en español, AA.
-Unattended: el usuario pidió expresamente no ser preguntado; se construye la dirección asignada sin ronda de tarjetas.
+Scope: the whole app (home, hand, question, final). Mode: experience. Platform: web.
+Audience: a Canarian family of mixed ages sharing one device.
+Job: start in under a minute and play in turns until there is a winner.
+Constraints: static, no backend, player-facing text in Spanish, AA.
+Unattended: the user explicitly asked not to be questioned; the assigned direction is built without a card round.
 
 ## Direction contract
 
-**THESIS:** El trivial se juega como una baraja española: cada turno se reparten tres cartas y eliges cuál te la juegas. Rechaza el tablero de quesitos y el concurso de tele con neones.
+**THESIS:** Trivia played like a Spanish deck of cards: each turn deals three cards and you choose which one to gamble on. Rejects the wedge board and the neon TV quiz show.
 
-**OWN-WORLD:** Mesa azul Atlántico, cartas blancas de esquina redonda, marco azul con pinta (los cortes del marco, como en los naipes, dicen la dificultad), dibujos de trazo negro rellenos en rojo, amarillo, verde y azul de naipe. El amarillo sobre la mesa queda reservado a los puntos y a la acción. Sansita y Asap.
+**OWN-WORLD:** Atlantic blue table, white round-cornered cards, blue frame with "pinta" (notches in the frame that, as in Spanish cards, carry meaning: here, difficulty), black-outlined artwork filled in card red, yellow, green and blue. Yellow on the table is reserved for points and action. Sansita and Asap.
 
-**STORY:** Veo los seis palos canarios, pongo nombres, reparto, elijo entre categoría y puntos, acierto o doy rebote, gana quien más suma.
+**STORY:** I see the Canarian suits, enter names, deal, choose between topic and points, get it right or give away a steal, and the highest score wins.
 
-**FIRST VIEWPORT:** Abanico grande de los seis palos ocupando el ancho, título "Mano a mano" bajo él, y la mesa de equipos con la acción amarilla "Repartir" visible sin desplazarse en escritorio.
+**FIRST VIEWPORT:** A large fan of the suits across the full width, the title "Mano a mano" below it, and the team table with the yellow "Repartir" action visible without scrolling on desktop.
 
-**FORM:** Baraja española, candidata 4 de 7 (verbena, casas de colores, chapas, baraja, carteles de Manrique, terrero de lucha, álbum de cromos). seed:21a1a2d336ad99b4. Retos descartados; del arcade se toma la ley de paleta: un color, un significado.
+**FORM:** Spanish deck, candidate 4 of 7 (street party, coloured houses, bottle caps, deck, Manrique posters, wrestling ring, sticker album). seed:21a1a2d336ad99b4. Challenges discarded; from the arcade it takes the palette law: one colour, one meaning.
 
 **FINISH:** "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"

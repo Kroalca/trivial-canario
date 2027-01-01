@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿Qué es un timple?', ['Una guitarra pequeña', 'Un tambor', 'Una flauta', 'Una pandereta'], 'Es típico de Canarias y suele tener cinco cuerdas.'],
     ['¿De quién son las caretas de «La casa de papel»?', ['Salvador Dalí', 'Pablo Picasso', 'Miguel de Cervantes', 'Luis Buñuel'], 'El bigote lo delata.'],
     ['¿Cómo se llama la prueba final de «Pasapalabra»?', ['El Rosco', 'La Ruleta', 'El Panel', 'La Rueda Mágica'], 'Son 25 definiciones, una por letra, colocadas en círculo.'],
@@ -27,7 +27,7 @@ export default {
     ['¿Cómo se llaman las hormigas de «El hormiguero»?', ['Trancas y Barrancas', 'Epi y Blas', 'Zipi y Zape', 'Pili y Mili'], 'El programa lo presenta Pablo Motos.'],
     ['¿Cómo se llama el muñeco de nieve de «Frozen»?', ['Olaf', 'Sven', 'Kristoff', 'Hans'], 'Sven es el reno.'],
   ],
-  media: [
+  medium: [
     ['¿Quién dirigió «Todo sobre mi madre»?', ['Pedro Almodóvar', 'Alejandro Amenábar', 'Fernando Trueba', 'Isabel Coixet'], 'Ganó el Óscar a la mejor película de habla no inglesa.'],
     ['¿Con qué productor argentino grabó Quevedo «Quédate»?', ['Bizarrap', 'Duki', 'Tainy', 'Nicki Nicole'], 'Fue una de las canciones más escuchadas del verano de 2022.'],
     ['¿De qué isla son Los Sabandeños?', ['Tenerife', 'Gran Canaria', 'La Palma', 'El Hierro'], 'El grupo nació en La Laguna en los años sesenta.'],
@@ -54,7 +54,7 @@ export default {
     ['¿Quién protagonizó «Gladiator» en el año 2000?', ['Russell Crowe', 'Mel Gibson', 'Gerard Butler', 'Kevin Costner'], 'Su personaje era Máximo Décimo Meridio, un general hispano.'],
     ['¿Cómo se llamaba la urbanización original de «La que se avecina»?', ['Mirador de Montepinar', 'Jardines del Sur', 'Las Encinas', 'Residencial Los Olivos'], 'Allí vivía Antonio Recio, mayorista que no limpia pescado. Luego se mudaron a Contubernio 49.'],
   ],
-  dificil: [
+  hard: [
     ['¿Con qué película ganó el Óscar Alejandro Amenábar?', ['Mar adentro', 'Los otros', 'Tesis', 'Ágora'], 'Cuenta la historia de Ramón Sampedro.'],
     ['¿Cuál fue la primera película española en ganar el Óscar de habla no inglesa?', ['Volver a empezar', 'Belle Époque', 'Viridiana', 'Mujeres al borde de un ataque de nervios'], 'La dirigió José Luis Garci, en 1982.'],
     ['¿Qué cantante grancanario representó a España en Eurovisión 1978?', ['José Vélez', 'Braulio', 'Caco Senante', 'Pedro Guerra'], 'Cantó «Bailemos un vals». Es de Telde.'],

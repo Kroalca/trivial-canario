@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿Cuál es la capital de Andalucía?', ['Sevilla', 'Málaga', 'Granada', 'Córdoba'], 'Andalucía tiene ocho provincias.'],
     ['¿Qué río pasa por Zaragoza?', ['El Ebro', 'El Duero', 'El Tajo', 'El Guadalquivir'], 'Desemboca en el Mediterráneo formando un delta.'],
     ['¿En qué ciudad está la Alhambra?', ['Granada', 'Córdoba', 'Toledo', 'Sevilla'], 'Fue palacio y fortaleza de los reyes nazaríes.'],
@@ -27,7 +27,7 @@ export default {
     ['¿Qué idioma es oficial en el País Vasco, además del castellano?', ['El euskera', 'El catalán', 'El gallego', 'El aranés'], 'No se le conoce parentesco seguro con ningún otro idioma vivo.'],
     ['¿Con qué país tiene España su frontera terrestre más larga?', ['Portugal', 'Francia', 'Marruecos', 'Andorra'], 'La llaman «la Raya» y mide unos 1.200 kilómetros.'],
   ],
-  media: [
+  medium: [
     ['¿Cuál es el pico más alto de la península ibérica?', ['Mulhacén', 'Aneto', 'Torre Cerredo', 'Almanzor'], 'Está en Sierra Nevada, pero el Teide es más alto.'],
     ['¿Cuál es el río más largo de la península ibérica?', ['El Tajo', 'El Ebro', 'El Duero', 'El Guadiana'], 'Desemboca en Lisboa. El Ebro es el más largo de los que discurren enteros por España.'],
     ['¿En qué museo está el «Guernica» de Picasso?', ['Reina Sofía', 'El Prado', 'Thyssen', 'Guggenheim de Bilbao'], 'Volvió a España en 1981, tras décadas en Nueva York.'],
@@ -54,7 +54,7 @@ export default {
     ['¿En qué año empezaron a circular los billetes y monedas de euro?', ['2002', '1999', '2000', '2005'], 'Convivieron con la peseta un par de meses.'],
     ['¿En qué comunidad están los lagos de Covadonga?', ['Asturias', 'Cantabria', 'Galicia', 'Aragón'], 'Son un final de etapa mítico de la Vuelta a España.'],
   ],
-  dificil: [
+  hard: [
     ['¿En qué año fue la batalla de las Navas de Tolosa?', ['1212', '1085', '1340', '1492'], 'Castilla, Aragón y Navarra vencieron juntas a los almohades.'],
     ['¿Qué rey expulsó a los jesuitas de España en 1767?', ['Carlos III', 'Felipe II', 'Fernando VII', 'Carlos IV'], 'A Carlos III se lo conoce también como «el mejor alcalde de Madrid».'],
     ['¿Qué apodo recibió la Constitución de 1812?', ['La Pepa', 'La Gloriosa', 'La Niña Bonita', 'La Nicolasa'], 'Se promulgó en Cádiz el 19 de marzo, día de San José.'],

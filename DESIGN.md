@@ -1,12 +1,13 @@
-# Diseño: Mano a mano
+# Design: Mano a mano
 
-El juego es una baraja española sobre una mesa azul.
+The game is a Spanish deck of cards on a blue table.
 
-- **Mesa** `#0d4a94`, honda `#093871`, texto secundario `#cfe2fb`.
-- **Naipe** blanco, tinta `#14213d`, marco `#1d5fb8`. Los cortes del marco (la «pinta») dicen la dificultad: uno, dos o tres.
-- **Amarillo** `#f7be16`: en la mesa, solo puntos y acción principal. Dentro de los dibujos es un color de naipe más.
-- **Rojo** `#cf2a2a`: índice de la carta, fallo y salir. **Verde** `#1b7f45`: acierto. Acierto y fallo llevan siempre icono.
-- **Blanco** en el marcador y los selectores: lo que está activo.
-- **Letra:** Sansita 700 para títulos, puntos y preguntas; Asap para lo demás.
-- **Dibujos:** SVG propios, trazo de 3,5 sobre 120, colores planos de naipe (`docs/js/dibujos.js`).
-- **Movimiento:** se destapan las cartas y la elegida crece hasta ser la pregunta. Nada más, y se apaga con movimiento reducido.
+- **Table** `#0d4a94`, deep `#093871`, secondary text `#cfe2fb`.
+- **Playing card** white, ink `#14213d`, frame `#1d5fb8`. Notches cut into the frame (the "pinta" of a Spanish deck) show the difficulty: one, two or three.
+- **Yellow** `#f7be16`: on the table, only points and the main action. Inside the artwork it is just another card colour.
+- **Red** `#cf2a2a`: card corner number, wrong answer and leaving. **Green** `#1b7f45`: correct answer. Right and wrong always carry an icon.
+- **White** in the scoreboard and pickers: whatever is active.
+- **Type:** Sansita 700 for titles, points and questions; Asap for everything else.
+- **Artwork:** original SVGs, 3.5 stroke on a 120 grid, flat card colours (`docs/js/artwork.js`).
+- **Motion:** cards are revealed and the chosen one grows into the question. Nothing else, and it is off with reduced motion.
+- **Favicon:** a white card with the dragon tree on the table blue (`docs/favicon.svg`; the `.ico` and `.png` are rendered from the same drawing).

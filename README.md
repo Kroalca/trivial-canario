@@ -1,31 +1,31 @@
 # Mano a mano
 
-Trivial web para jugar en familia, de 2 a 6 equipos, con sabor canario.
+A web trivia game for families, for 2 to 6 teams, with a Canary Islands flavour. The game itself is in Spanish; the code and docs are in English.
 
-**Jugar:** https://kroalca.github.io/trivial-canario/
+**Play:** https://kroalca.github.io/trivial-canario/
 
-## Cómo se juega
+## How to play
 
-1. Pon los nombres de los equipos y reparte.
-2. En cada turno salen tres cartas: fácil (10 puntos), media (20) y difícil (30).
-3. Si el equipo falla, hay rebote: el siguiente puede responder por la mitad de puntos.
-4. La última ronda vale doble. Gana quien más puntos tenga.
+1. Enter the team names and deal.
+2. Each turn deals three cards: easy (10 points), medium (20) and hard (30).
+3. If the team misses, the next team can steal for half the points.
+4. The last round is worth double. The highest score wins.
 
-La partida se guarda en el dispositivo por si hay que dejarla a medias.
+The game is saved on the device in case it has to be left halfway.
 
-## Cambiar o añadir preguntas
+## Changing or adding questions
 
-Están en `docs/js/preguntas/`, un archivo por tema. Cada fila es:
+They live in `docs/js/questions/`, one file per topic. Each row is:
 
 ```js
 ['¿Pregunta?', ['Correcta', 'Falsa', 'Falsa', 'Falsa'], 'Dato que se enseña al final.'],
 ```
 
-Mantén al menos 10 por tema y nivel, y añade las nuevas al final de su lista. Si cambias la cantidad, actualiza también la prueba que las cuenta.
+Keep at least 10 per topic and level, and add new ones at the end of their list: saved ids depend on the position.
 
-## Desarrollo
+## Development
 
-Sin dependencias ni compilación. La web es la carpeta `docs/`.
+No dependencies and no build step. The site is the `docs/` folder.
 
 ```bash
 python3 -m http.server 5188 --directory docs
@@ -35,4 +35,6 @@ python3 -m http.server 5188 --directory docs
 npm test
 ```
 
-Tipografías: Sansita y Asap, de Omnibus-Type (SIL Open Font License).
+All code, file names, comments and docs are in English. Only the text players see is in Spanish.
+
+Fonts: Sansita and Asap, by Omnibus-Type (SIL Open Font License).

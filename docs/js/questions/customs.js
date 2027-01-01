@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿Con qué salsa se sirven las papas arrugadas?', ['Mojo', 'Alioli', 'Romesco', 'Pesto'], 'El rojo suele llevar pimienta y el verde, cilantro.'],
     ['¿De qué está hecho el gofio?', ['De cereales tostados y molidos', 'De papas secas', 'De plátano deshidratado', 'De queso rallado'], 'Los antiguos canarios ya lo comían.'],
     ['¿Qué fruta canaria se reconoce por sus motitas?', ['El plátano', 'La naranja', 'La uva', 'La pera'], 'La Palma y Tenerife son grandes productoras.'],
@@ -27,7 +27,7 @@ export default {
     ['¿Con qué fruta se hace el vino?', ['La uva', 'La manzana', 'La ciruela', 'La cereza'], 'En Canarias hay viñas desde el siglo XV.'],
     ['¿Qué recoge el Ratoncito Pérez?', ['Los dientes de leche', 'Los juguetes viejos', 'Los calcetines', 'Las cartas a los Reyes'], 'El padre Coloma lo hizo famoso con un cuento para Alfonso XIII, que era un niño.'],
   ],
-  media: [
+  medium: [
     ['¿De qué isla es el queso majorero?', ['Fuerteventura', 'La Palma', 'El Hierro', 'Tenerife'], 'Se hace con leche de cabra y tiene denominación de origen.'],
     ['¿Qué es un baifo?', ['Un cabrito', 'Un pez', 'Un potaje', 'Un sombrero'], 'Viene de la lengua de los antiguos canarios.'],
     ['Si alguien dice «¡qué pelete!», ¿qué le pasa?', ['Tiene frío', 'Tiene hambre', 'Está cansado', 'Está enamorado'], 'En Canarias, un pelete es un frío intenso.'],
@@ -54,7 +54,7 @@ export default {
     ['¿En qué ciudad se celebra la Feria de Abril?', ['Sevilla', 'Granada', 'Córdoba', 'Huelva'], 'Empezó en 1847 como feria de ganado.'],
     ['¿Cuál es el ingrediente principal del hummus?', ['Los garbanzos', 'Las lentejas', 'La berenjena', 'El yogur'], 'Lleva también tahini, que es pasta de sésamo.'],
   ],
-  dificil: [
+  hard: [
     ['¿Qué es el jable?', ['Arena', 'Viento', 'Lava', 'Niebla'], 'Es arena clara, muy presente en Lanzarote y Fuerteventura.'],
     ['¿Qué es un enyesque?', ['Un aperitivo', 'Un vendaje', 'Una pared encalada', 'Un nudo marinero'], 'Lo que se pica para acompañar la bebida.'],
     ['¿Qué es un machango?', ['Un muñeco o monigote', 'Un mango grande', 'Un martillo', 'Un camino de cabras'], 'También se le dice a quien hace tonterías.'],

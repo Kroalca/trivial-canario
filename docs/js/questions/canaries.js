@@ -1,6 +1,6 @@
-// Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
+// Each row: [question, [correct, wrong, wrong, wrong], fact]. Answers are shuffled at play time.
 export default {
-  facil: [
+  easy: [
     ['¿En qué isla está el Teide?', ['Tenerife', 'Gran Canaria', 'La Palma', 'Lanzarote'], 'Con 3.715 metros, es el pico más alto de España.'],
     ['¿Cómo llamamos al autobús en Canarias?', ['Guagua', 'Colectivo', 'Camión', 'Chiva'], 'La misma palabra se usa en Cuba, Puerto Rico y República Dominicana.'],
     ['¿En qué isla está el Parque Nacional de Timanfaya?', ['Lanzarote', 'El Hierro', 'Fuerteventura', 'La Gomera'], 'En algunos puntos el calor del subsuelo todavía sirve para asar comida.'],
@@ -27,7 +27,7 @@ export default {
     ['¿Cuál es la isla canaria con más habitantes?', ['Tenerife', 'Gran Canaria', 'Lanzarote', 'Fuerteventura'], 'Gran Canaria es la segunda, bastante cerca.'],
     ['¿A qué continente pertenecen geográficamente las islas Canarias?', ['África', 'Europa', 'América', 'Asia'], 'Políticamente forman parte de España y de la Unión Europea.'],
   ],
-  media: [
+  medium: [
     ['¿Qué artista ideó los Jameos del Agua, en Lanzarote?', ['César Manrique', 'Óscar Domínguez', 'Martín Chirino', 'Néstor de la Torre'], 'Manrique nació en Arrecife en 1919 y marcó el paisaje de toda la isla.'],
     ['¿Cuál fue la última isla en la que paró Colón antes de cruzar el Atlántico en 1492?', ['La Gomera', 'Gran Canaria', 'La Palma', 'El Hierro'], 'Zarpó de San Sebastián de La Gomera a principios de septiembre.'],
     ['¿Qué roque es el gran símbolo de las cumbres de Gran Canaria?', ['Roque Nublo', 'Roque de Agando', 'Roque Cinchado', 'Roque de los Muchachos'], 'Mide unos 80 metros desde su base.'],
@@ -54,7 +54,7 @@ export default {
     ['¿En qué isla está la caldera de Bandama?', ['Gran Canaria', 'La Palma', 'Tenerife', 'Lanzarote'], 'Mide cerca de un kilómetro de diámetro.'],
     ['¿En qué isla está el macizo de Anaga?', ['Tenerife', 'Gran Canaria', 'La Gomera', 'El Hierro'], 'Es Reserva de la Biosfera y tiene bosques de laurisilva.'],
   ],
-  dificil: [
+  hard: [
     ['¿Cómo se llamaban los antiguos pobladores de El Hierro?', ['Bimbaches', 'Majos', 'Benahoaritas', 'Gomeros'], 'Los majos vivían en Lanzarote y Fuerteventura, y los benahoaritas en La Palma.'],
     ['¿En qué año terminó la conquista de Tenerife y, con ella, la de Canarias?', ['1496', '1402', '1478', '1512'], 'Había empezado en Lanzarote casi un siglo antes.'],
     ['¿Qué normando inició la conquista de Canarias en 1402?', ['Jean de Béthencourt', 'Alonso Fernández de Lugo', 'Pedro de Vera', 'Lancelotto Malocello'], 'Lo acompañaba Gadifer de la Salle. Betancuria debe su nombre a Béthencourt.'],
