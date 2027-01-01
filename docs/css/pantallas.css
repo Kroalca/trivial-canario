@@ -72,7 +72,7 @@
 .dato button { flex: none; }
 
 /* Final */
-.final { margin-block: auto; padding-block: 1rem; display: grid; justify-items: center; gap: 1.1rem; }
+.final { margin-block: auto; padding-block: 1rem; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1.1rem; }
 .final .abanico { padding-block: .5rem 1rem; }
 .final .abanico .naipe { width: clamp(4.5rem, 8vw, 6rem); margin-inline: -.5rem; }
 .final .abanico .naipe > span:last-child { display: none; }
@@ -88,7 +88,7 @@
 .acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
 
 @media (max-width: 44rem) {
-  .portada { grid-template-columns: 1fr; row-gap: 1rem; }
+  .portada { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; }
   #ajustes { gap: .9rem; }
   .selector legend { margin-bottom: .3rem; }
   .portada header > p { margin-top: .6rem; max-width: none; }
@@ -104,5 +104,6 @@
   .opcion { min-height: 3.5rem; }
   .pregunta h1 { margin-block: .8rem 1.1rem; }
   .tema .dibujo { width: 3.25rem; }
+  .final .abanico .naipe { margin-inline: -.75rem; }
   .dato { flex-direction: column; align-items: stretch; gap: 1rem; margin-top: 1rem; }
 }

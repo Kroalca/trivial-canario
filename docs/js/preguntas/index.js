@@ -4,8 +4,9 @@ import futbol from './futbol.js';
 import espectaculo from './espectaculo.js';
 import ciencia from './ciencia.js';
 import costumbres from './costumbres.js';
+import videojuegos from './videojuegos.js';
 
-const TEMAS = { canarias, espana, futbol, espectaculo, ciencia, costumbres };
+const TEMAS = { canarias, espana, futbol, espectaculo, ciencia, costumbres, videojuegos };
 
 const crearPregunta = (tema, nivel) => ([texto, [correcta, ...falsas], dato], indice) =>
   Object.freeze({ id: `${tema}-${nivel}-${indice}`, tema, nivel, texto, correcta, falsas, dato });

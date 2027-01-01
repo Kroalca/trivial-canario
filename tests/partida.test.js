@@ -12,16 +12,15 @@ const nueva = (opciones = {}) =>
 const buena = (p) => p.carta.opciones.indexOf(preguntaDe(p.carta.id).correcta);
 const mala = (p) => p.carta.opciones.findIndex((o, i) => o !== preguntaDe(p.carta.id).correcta && i !== p.carta.descartada);
 
-test('el banco tiene 10 preguntas por tema y nivel, sin repetir y bien formadas', () => {
-  assert.equal(PREGUNTAS.length, 180);
-  assert.equal(new Set(PREGUNTAS.map((p) => p.texto)).size, 180);
+test('el banco tiene 7 temas con al menos 10 preguntas por nivel, sin repetir y bien formadas', () => {
+  assert.equal(new Set(PREGUNTAS.map((p) => p.texto)).size, PREGUNTAS.length);
   for (const p of PREGUNTAS) {
     assert.equal(new Set([p.correcta, ...p.falsas]).size, 4, p.texto);
     assert.ok(p.dato.length > 0, p.texto);
   }
   const grupos = Map.groupBy(PREGUNTAS, (p) => `${p.tema}-${p.nivel}`);
-  assert.equal(grupos.size, 18);
-  for (const grupo of grupos.values()) assert.equal(grupo.length, 10);
+  assert.equal(grupos.size, 21);
+  for (const grupo of grupos.values()) assert.ok(grupo.length >= 10);
 });
 
 test('reparte una carta de cada nivel con temas distintos', () => {

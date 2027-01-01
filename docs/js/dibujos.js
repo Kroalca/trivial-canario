@@ -64,6 +64,14 @@ const platanos = marco(`
   <path d="M24 78c2-12 7-21 14-27M46 84c-1-12 1-22 5-31M72 58c3 9 7 16 12 22"/>
   <path ${ROJO} d="M17 97l8 1-5 5zM50 108l7-2-2 6zM93 97l6-4 1 7z"/>`);
 
+const mando = marco(`
+  <path d="M60 36c0-14 16-8 16-20 0-6-5-9-10-9"/>
+  <path ${ROJO} d="M30 36h60c16 0 22 22 25 46 2 17-15 23-24 10l-9-13H38l-9 13c-9 13-26 7-24-10 3-24 9-46 25-46z"/>
+  <path ${BLANCO} d="M30 46h9v8h8v9h-8v8h-9v-8h-8v-9h8z"/>
+  <circle ${AMARILLO} cx="86" cy="48" r="5"/><circle ${VERDE} cx="96" cy="58" r="5"/>
+  <circle ${AZUL} cx="76" cy="58" r="5"/><circle ${BLANCO} cx="86" cy="68" r="5"/>
+  <path d="M55 52h10"/>`);
+
 const icono = (trazo) =>
   `<svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="${trazo}"/></svg>`;
 
@@ -76,4 +84,5 @@ export const TEMAS = {
   espectaculo: { nombre: 'Cine, tele y música', dibujo: timple },
   ciencia: { nombre: 'Ciencia y naturaleza', dibujo: observatorio },
   costumbres: { nombre: 'Comida y costumbres', dibujo: platanos },
+  videojuegos: { nombre: 'Videojuegos y anime', dibujo: mando },
 };

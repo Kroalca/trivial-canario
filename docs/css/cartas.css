@@ -25,21 +25,21 @@
 .pinta i { width: .8rem; background: #fff; }
 .dibujo { display: block; width: 62%; }
 
-/* Abanico de los seis temas */
+/* Abanico de los temas */
 .abanico { display: flex; justify-content: center; padding-block: 1.25rem 2.5rem; }
 .abanico .naipe {
-  --giro: calc((var(--i) - 2.5) * 5deg);
-  --caida: calc((var(--i) - 2.5) * (var(--i) - 2.5) * .42rem);
+  --giro: calc((var(--i) - var(--centro)) * 4.3deg);
+  --caida: calc((var(--i) - var(--centro)) * (var(--i) - var(--centro)) * .32rem);
   flex: 0 0 auto;
-  width: clamp(5.5rem, 15.5vw, 12rem);
+  width: clamp(5.5rem, 13.3vw, 10.75rem);
   aspect-ratio: 5 / 7.4;
-  margin-inline: calc(clamp(5.5rem, 15.5vw, 12rem) * -.05);
+  margin-inline: calc(clamp(5.5rem, 13.3vw, 10.75rem) * -.05);
   gap: .6rem;
   transform: translateY(var(--caida)) rotate(var(--giro));
   animation: abrir .9s var(--salida) backwards;
 }
 .abanico .naipe > span:last-child { max-width: 72%; min-height: 2.5em; font: 700 clamp(.7rem, 1.35vw, 1.1rem)/1.15 var(--titulo); display: grid; place-items: center; }
-@keyframes abrir { from { transform: translateX(calc((2.5 - var(--i)) * 90%)) translateY(1rem) rotate(0); } }
+@keyframes abrir { from { transform: translateX(calc((var(--centro) - var(--i)) * 90%)) translateY(1rem) rotate(0); } }
 
 /* Las tres cartas del turno */
 .reparto { display: flex; justify-content: center; gap: clamp(.5rem, 2.5vw, 2rem); perspective: 1200px; }
@@ -73,11 +73,11 @@
   .pinta.abajo { bottom: calc(.4rem - 2px); }
   .pinta i { width: .5rem; }
   .abanico { padding-block: .5rem 1.5rem; }
-  .abanico .naipe { --caida: calc((var(--i) - 2.5) * (var(--i) - 2.5) * .2rem); width: 5.25rem; margin-inline: -.85rem; border-radius: .7rem; }
+  .abanico .naipe { --caida: calc((var(--i) - var(--centro)) * (var(--i) - var(--centro)) * .15rem); width: 4.75rem; margin-inline: -.85rem; border-radius: .7rem; }
   .abanico .naipe > span:last-child { display: none; }
   .carta .naipe { aspect-ratio: 5 / 9.2; padding-bottom: 1.25rem; }
   .carta .dibujo { margin-top: 1.25rem; }
-  .carta .naipe > span:nth-last-child(3) { padding-inline: .6rem; min-height: 3.3em; display: grid; place-items: center; }
+  .carta .naipe > span:nth-last-child(3) { padding-inline: .6rem; font-size: clamp(.7rem, 3.5vw, 1.1rem); min-height: 3.3em; display: grid; place-items: center; }
   .indice { top: .8rem; left: .8rem; }
   .indice.reves { inset: auto .8rem .8rem auto; }
 }

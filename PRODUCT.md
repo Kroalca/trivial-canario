@@ -16,7 +16,7 @@ Una familia de Canarias, de edades distintas, jugando junta con un solo disposit
 Un trivial sencillo para jugar en familia sin instalar nada. Gana quien suma más puntos; las preguntas difíciles dan más. Éxito: abrir el enlace y estar jugando en menos de un minuto.
 
 ## Positioning
-Preguntas pensadas para gente de Canarias: historia, naturaleza, comida y habla de las islas, junto a cultura española y general. El deporte es sobre todo fútbol; nada de hockey ni deportes ajenos.
+Preguntas pensadas para gente de Canarias: historia, naturaleza, comida y habla de las islas, junto a cultura española y general. El deporte es sobre todo fútbol; nada de hockey ni deportes ajenos. Hay un tema de videojuegos con algo de Pokémon y anime, en menor cantidad.
 
 ## Operating Context
 Un dispositivo compartido; alguien lee en voz alta. Debe leerse a cierta distancia y con una mano.

@@ -27,7 +27,7 @@ const selector = (nombre, titulo, opciones, elegido) => `
   </fieldset>`;
 
 const abanico = () => `
-  <ul class="abanico" aria-label="Temas del juego">${Object.values(TEMAS).map(({ nombre, dibujo }, i) => `
+  <ul class="abanico" style="--centro:${(Object.keys(TEMAS).length - 1) / 2}" aria-label="Temas del juego">${Object.values(TEMAS).map(({ nombre, dibujo }, i) => `
     <li class="naipe" style="--i:${i}">${pinta(['facil', 'media', 'dificil'][i % 3])}${dibujo}<span>${nombre}</span></li>`).join('')}
   </ul>`;
 
