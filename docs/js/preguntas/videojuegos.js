@@ -1,5 +1,5 @@
 // Cada fila: [pregunta, [correcta, falsa, falsa, falsa], dato]. Las respuestas se barajan al jugar.
-// En cada nivel: ocho de videojuegos, dos de Pokémon y dos de anime.
+// La mayoría son de videojuegos; Pokémon y anime van en menor cantidad.
 export default {
   facil: [
     ['¿Cómo se llama el hermano de Mario?', ['Luigi', 'Wario', 'Toad', 'Yoshi'], 'Viste de verde y es más alto que Mario.'],
@@ -14,6 +14,14 @@ export default {
     ['¿Con qué se captura a un Pokémon?', ['Con una Poké Ball', 'Con una red', 'Con un lazo', 'Con una jaula'], 'La más potente es la Master Ball, que nunca falla.'],
     ['¿En qué serie sale Goku?', ['Dragon Ball', 'Naruto', 'One Piece', 'Los Caballeros del Zodiaco'], 'Su ataque más famoso es el Kamehameha, u «onda vital».'],
     ['¿De dónde saca Doraemon sus inventos?', ['De un bolsillo en la barriga', 'De una mochila', 'De un armario', 'De un sombrero'], 'Es un gato robot que viene del siglo XXII.'],
+    ['¿De qué empresa es la consola Xbox?', ['Microsoft', 'Sony', 'Nintendo', 'Sega'], 'La primera salió en 2001.'],
+    ['¿Qué dinosaurio verde monta Mario?', ['Yoshi', 'Koopa', 'Birdo', 'Rex'], 'Apareció en «Super Mario World».'],
+    ['¿A qué animales atacas en «Angry Birds»?', ['A unos cerdos', 'A unos gatos', 'A unas serpientes', 'A unos lobos'], 'Los cerdos verdes les habían robado los huevos.'],
+    ['¿Cómo se llama ahora el juego de fútbol que antes era «FIFA»?', ['EA Sports FC', 'eFootball', 'Football Manager', 'Top Eleven'], 'Cambió de nombre en 2023.'],
+    ['¿Qué cuidabas en un Tamagotchi?', ['Una mascota virtual', 'Una ciudad', 'Un coche', 'Una granja'], 'Salió en Japón en 1996 y cabía en un llavero.'],
+    ['¿Qué juntas en «Candy Crush»?', ['Caramelos', 'Joyas', 'Frutas', 'Burbujas'], 'Hay que unir al menos tres iguales.'],
+    ['¿Qué Pokémon habla y va con el Team Rocket?', ['Meowth', 'Psyduck', 'Jigglypuff', 'Gengar'], 'Sus compañeros son Jessie y James.'],
+    ['¿Cuántos años tiene Shin-chan?', ['5', '3', '8', '10'], 'Su perro se llama Nevado.'],
   ],
   media: [
     ['¿Cómo se llama el héroe de «The Legend of Zelda»?', ['Link', 'Zelda', 'Ganon', 'Epona'], 'Mucha gente cree que Zelda es él, pero Zelda es la princesa.'],
@@ -28,6 +36,14 @@ export default {
     ['¿Cuál era el Pokémon inicial de agua en los primeros juegos?', ['Squirtle', 'Totodile', 'Mudkip', 'Piplup'], 'Los otros dos eran Bulbasaur y Charmander.'],
     ['¿Qué quiere llegar a ser Luffy, el de «One Piece»?', ['Rey de los Piratas', 'Hokage', 'Maestro Pokémon', 'Capitán de la Marina'], 'Su cuerpo se estira como la goma.'],
     ['¿En qué posición juega Benji, el de «Oliver y Benji»?', ['Portero', 'Delantero', 'Defensa', 'Centrocampista'], 'En Japón la serie se llama «Captain Tsubasa».'],
+    ['¿Qué empresa crea el virus en «Resident Evil»?', ['Umbrella', 'Abstergo', 'Aperture', 'Shinra'], 'Su logo es un paraguas rojo y blanco.'],
+    ['¿Qué personaje de «Street Fighter» lleva quimono blanco y cinta roja?', ['Ryu', 'Guile', 'Blanka', 'Dhalsim'], 'Su ataque más famoso es el Hadoken.'],
+    ['¿Quién es la protagonista de «Metroid»?', ['Samus Aran', 'Lara Croft', 'Jill Valentine', 'Chun-Li'], 'Al final del primer juego se descubría que era una mujer.'],
+    ['¿Cómo llaman al protagonista de «GTA: San Andreas»?', ['CJ', 'Niko', 'Trevor', 'Tommy'], 'Su nombre completo es Carl Johnson.'],
+    ['¿Qué saga protagoniza el Jefe Maestro?', ['Halo', 'Doom', 'Call of Duty', 'Mass Effect'], 'Lo acompaña una inteligencia artificial llamada Cortana.'],
+    ['¿Quién es el protagonista de «Assassin’s Creed II»?', ['Ezio Auditore', 'Altaïr', 'Connor', 'Edward Kenway'], 'La historia pasa por Florencia y Venecia.'],
+    ['¿En qué evoluciona Magikarp?', ['Gyarados', 'Dragonite', 'Lapras', 'Seadra'], 'Pasa de ser casi inútil a ser temible.'],
+    ['¿Qué objeto es la clave de «Death Note»?', ['Un cuaderno', 'Una espada', 'Un anillo', 'Una máscara'], 'Quien tiene su nombre escrito en él, muere.'],
   ],
   dificil: [
     ['¿Qué juego de Atari de 1972 imitaba una partida de tenis de mesa?', ['Pong', 'Breakout', 'Asteroids', 'Space Invaders'], 'Fue el primer gran éxito de las máquinas recreativas.'],
@@ -42,5 +58,13 @@ export default {
     ['¿Cuántos Pokémon había en la primera generación, contando a Mew?', ['151', '100', '200', '251'], 'Mew se escondió en el juego casi en secreto.'],
     ['¿Quién dirigió «El viaje de Chihiro»?', ['Hayao Miyazaki', 'Isao Takahata', 'Katsuhiro Otomo', 'Mamoru Hosoda'], 'Ganó el Óscar a la mejor película de animación.'],
     ['¿Qué otra serie creó Akira Toriyama, además de «Dragon Ball»?', ['Dr. Slump', 'Ranma ½', 'Detective Conan', 'Captain Tsubasa'], 'Su protagonista es Arale, una niña robot con mucha fuerza.'],
+    ['¿Qué estudio español creó «Commandos»?', ['Pyro Studios', 'Dinamic', 'MercurySteam', 'Tequila Works'], 'El primero, «Behind Enemy Lines», salió en 1998.'],
+    ['¿A cuántos colosos te enfrentas en «Shadow of the Colossus»?', ['16', '8', '12', '24'], 'Aparte de los colosos, casi no hay enemigos.'],
+    ['¿Cuál fue la última consola de sobremesa de Sega?', ['Dreamcast', 'Saturn', 'Mega Drive', 'Master System'], 'Dejó de fabricarse en 2001.'],
+    ['¿Cómo se llama la inteligencia artificial que te pone a prueba en «Portal»?', ['GLaDOS', 'HAL 9000', 'SHODAN', 'Cortana'], 'Promete una tarta que se volvió una broma famosa.'],
+    ['¿Cómo se llama el protagonista de «Monkey Island»?', ['Guybrush Threepwood', 'Jack Sparrow', 'LeChuck', 'Manny Calavera'], 'Presume de aguantar la respiración diez minutos.'],
+    ['¿Qué familia caza vampiros con un látigo en «Castlevania»?', ['Belmont', 'Redfield', 'Van Helsing', 'Strife'], 'Su gran enemigo es Drácula.'],
+    ['¿Quién creó Pokémon?', ['Satoshi Tajiri', 'Shigeru Miyamoto', 'Ken Sugimori', 'Junichi Masuda'], 'Se inspiró en su afición infantil a coleccionar insectos.'],
+    ['¿Quién creó «Mazinger Z»?', ['Go Nagai', 'Osamu Tezuka', 'Leiji Matsumoto', 'Masami Kurumada'], 'La serie llegó a la televisión española en 1978.'],
   ],
 };

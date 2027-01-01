@@ -1,9 +1,10 @@
 import { crearPartida, elegirCarta, responder, siguienteTurno } from './partida.js';
+import { PREGUNTAS } from './preguntas/index.js';
 import { guardar, leer, partidaGuardada } from './memoria.js';
 import * as vistas from './vistas.js';
 
 const AJUSTES_INICIALES = { cuantos: 2, nombres: Array(6).fill(''), rondas: 6, segundos: 0 };
-const MAX_VISTAS = 170; // Al pasar de aquí se olvidan las más antiguas y pueden volver a salir.
+const MAX_VISTAS = Math.floor(PREGUNTAS.length * 0.7); // Al pasar de aquí se olvidan las más antiguas y pueden volver a salir.
 const SEGUNDOS_DE_AVISO = 10;
 const PAUSA_ANTITOQUE = 400; // ms. Evita que un doble toque conteste por el equipo del rebote.
 const PANTALLAS = {
