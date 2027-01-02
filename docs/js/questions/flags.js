@@ -37,6 +37,10 @@ export default {
     flag('ph', ['Filipinas', 'Cuba', 'República Checa', 'Puerto Rico'], 'Si se pone con el rojo arriba, significa que el país está en guerra.'),
     flag('ng', ['Nigeria', 'Irlanda', 'Arabia Saudí', 'Italia'], 'El verde representa la agricultura.'),
     flag('pk', ['Pakistán', 'Argelia', 'Turquía', 'Arabia Saudí'], 'La franja blanca representa a las minorías religiosas.'),
+    flag('va', ['Ciudad del Vaticano', 'España', 'Malta', 'Suiza'], 'Lleva las llaves de san Pedro. Es cuadrada, como la de Suiza.'),
+    flag('kp', ['Corea del Norte', 'Corea del Sur', 'China', 'Cuba'], 'Su capital es Pionyang.'),
+    flag('ad', ['Andorra', 'España', 'Francia', 'Venezuela'], 'El escudo lleva la mitra de un obispo y dos vacas.'),
+    flag('ci', ['Costa de Marfil', 'Italia', 'Níger', 'Nigeria'], 'El naranja representa la sabana y el verde, los bosques.'),
   ],
   medium: [
     flag('au', ['Australia', 'Nueva Zelanda', 'Reino Unido', 'Fiyi'], 'La estrella grande tiene siete puntas.'),
@@ -75,6 +79,10 @@ export default {
     flag('cm', ['Camerún', 'Senegal', 'Ghana', 'Angola'], 'A su selección de fútbol la llaman «los leones indomables».'),
     flag('ir', ['Irán', 'Irak', 'Kurdistán', 'Hungría'], 'En los bordes pone «Dios es grande» 22 veces.'),
     flag('th', ['Tailandia', 'Países Bajos', 'Camboya', 'Laos'], 'La franja azul del centro representa a la monarquía.'),
+    flag('mg', ['Madagascar', 'Bielorrusia', 'Omán', 'Bulgaria'], 'Es la isla de los lémures y los baobabs.'),
+    flag('lu', ['Luxemburgo', 'Francia', 'Paraguay', 'Croacia'], 'La de Países Bajos es casi igual, con el azul más oscuro.'),
+    flag('jo', ['Jordania', 'Siria', 'Irak', 'Kuwait'], 'Las siete puntas de la estrella recuerdan el comienzo del Corán.'),
+    flag('ht', ['Haití', 'Cuba', 'Puerto Rico', 'República Dominicana'], 'En el centro hay una palmera con cañones y banderas.'),
   ],
   hard: [
     flag('np', ['Nepal', 'Bután', 'Sri Lanka', 'Mongolia'], 'Es la única bandera de un país que no es rectangular.'),
@@ -113,5 +121,9 @@ export default {
     flag('li', ['Liechtenstein', 'Haití', 'Andorra', 'Luxemburgo'], 'Le añadieron la corona al descubrir, en los Juegos de 1936, que era igual que la de Haití.'),
     flag('lr', ['Liberia', 'Estados Unidos', 'Malasia', 'Puerto Rico'], 'Se parece a la de Estados Unidos porque el país lo fundaron afroamericanos que emigraron de allí.'),
     flag('tt', ['Trinidad y Tobago', 'Jamaica', 'Papúa Nueva Guinea', 'Angola'], 'Es de 1962, cuando el país se independizó del Reino Unido.'),
+    flag('tz', ['Tanzania', 'Namibia', 'Jamaica', 'Botsuana'], 'Une los colores de dos países que se juntaron en 1964: Tanganica y Zanzíbar.'),
+    flag('bs', ['Bahamas', 'Barbados', 'Cuba', 'Santa Lucía'], 'El azul es el mar; el amarillo, la arena y el sol.'),
+    flag('sr', ['Surinam', 'Togo', 'Burkina Faso', 'Guyana'], 'Es el único país de América del Sur donde el idioma oficial es el neerlandés.'),
+    flag('lc', ['Santa Lucía', 'Bahamas', 'Barbados', 'San Vicente y las Granadinas'], 'Los triángulos son los Pitons, dos montañas volcánicas junto al mar.'),
   ],
 };

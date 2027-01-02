@@ -40,6 +40,10 @@ export default {
     ['¿En qué deporte se usan una tabla y las olas?', ['Surf', 'Remo', 'Esgrima', 'Waterpolo'], 'Nació en las islas de la Polinesia, como Hawái.'],
     ['¿Qué tarjeta se enseña como aviso en fútbol?', ['La amarilla', 'La roja', 'La verde', 'La azul'], 'Con dos en el mismo partido, te expulsan.'],
     ['¿Con qué se golpea la pelota en el béisbol?', ['Con un bate', 'Con una raqueta', 'Con el pie', 'Con un palo curvo'], 'El bateador tiene que recorrer cuatro bases.'],
+    ['¿En qué deporte se golpea un volante de plumas?', ['Bádminton', 'Tenis', 'Squash', 'Pádel'], 'En los remates puede ir a más de 400 kilómetros por hora.'],
+    ['¿Cuántos jugadores por equipo hay en la pista en voleibol?', ['6', '5', '7', '11'], 'En vóley playa son solo dos.'],
+    ['¿De qué color es la camiseta del Real Madrid en casa?', ['Blanca', 'Roja', 'Azul', 'Amarilla'], 'Por eso los llaman «merengues».'],
+    ['¿En qué país nació Diego Maradona?', ['Argentina', 'Italia', 'Uruguay', 'Colombia'], 'En Nápoles lo adoran: ganó allí dos Ligas.'],
   ],
   medium: [
     ['¿Qué equipo inglés juega en Anfield?', ['Liverpool', 'Everton', 'Arsenal', 'Chelsea'], 'Antes de los partidos la afición canta «You’ll Never Walk Alone».'],
@@ -84,6 +88,10 @@ export default {
     ['¿En qué equipo de la NBA jugó Kobe Bryant toda su carrera?', ['Los Angeles Lakers', 'Boston Celtics', 'Chicago Bulls', 'Miami Heat'], 'Ganó cinco anillos.'],
     ['¿De qué país era el piloto de Fórmula 1 Ayrton Senna?', ['Brasil', 'Italia', 'Argentina', 'Portugal'], 'Ganó tres Mundiales.'],
     ['¿En qué estadio juega el Manchester United?', ['Old Trafford', 'Anfield', 'Stamford Bridge', 'Wembley'], 'Lo llaman «el teatro de los sueños».'],
+    ['¿De qué país es el tenista Novak Djokovic?', ['Serbia', 'Croacia', 'Rusia', 'Eslovenia'], 'Nació en Belgrado en 1987.'],
+    ['¿Qué equipo alemán es famoso por su «muro amarillo» en la grada?', ['Borussia Dortmund', 'Bayern de Múnich', 'Schalke 04', 'Hamburgo'], 'En esa grada caben unas 25.000 personas de pie.'],
+    ['¿A qué altura está el aro de baloncesto?', ['3,05 metros', '2,75 metros', '3,50 metros', '2,90 metros'], 'Son diez pies, la medida que se usó desde el principio.'],
+    ['¿En qué ciudad se juega el torneo de tenis de Roland Garros?', ['París', 'Londres', 'Nueva York', 'Montecarlo'], 'Roland Garros fue un aviador francés.'],
   ],
   hard: [
     ['¿A qué selección ganó España la final de la Eurocopa de 1964?', ['Unión Soviética', 'Italia', 'Hungría', 'Dinamarca'], 'Marcelino marcó de cabeza el 2-1 en el Bernabéu.'],
@@ -126,5 +134,9 @@ export default {
     ['¿Qué selección ganó el Mundial de 1966?', ['Inglaterra', 'Alemania Federal', 'Portugal', 'Brasil'], 'Jugaba en casa y ganó la final en Wembley.'],
     ['¿Qué equipo inglés ganó dos Copas de Europa seguidas con Brian Clough?', ['Nottingham Forest', 'Aston Villa', 'Leeds United', 'Derby County'], 'Fueron las de 1979 y 1980.'],
     ['¿En qué prueba hizo Bob Beamon 8,90 metros en México 68?', ['Salto de longitud', 'Triple salto', 'Salto con pértiga', 'Lanzamiento de peso'], 'El récord del mundo le duró casi 23 años.'],
+    ['¿A qué ciclista belga llamaban «el Caníbal»?', ['Eddy Merckx', 'Bernard Hinault', 'Jacques Anquetil', 'Fausto Coppi'], 'Ganó cinco Tours y cinco Giros.'],
+    ['¿Qué portero ganó el Balón de Oro en 1963?', ['Lev Yashin', 'Gordon Banks', 'Dino Zoff', 'Ricardo Zamora'], 'Era soviético y lo llamaban «la Araña Negra».'],
+    ['¿A qué selección ganó Francia la final del Mundial de 1998?', ['Brasil', 'Italia', 'Croacia', 'Alemania'], 'Fue un 3-0 con dos goles de cabeza de Zidane.'],
+    ['¿Qué tenista ganó en 1988 los cuatro grandes torneos y el oro olímpico?', ['Steffi Graf', 'Martina Navratilova', 'Chris Evert', 'Gabriela Sabatini'], 'Es alemana y tenía solo 19 años.'],
   ],
 };

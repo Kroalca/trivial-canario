@@ -36,6 +36,10 @@ export default {
     ['¿Cómo se llama nuestra galaxia?', ['La Vía Láctea', 'Andrómeda', 'La Osa Mayor', 'El Sistema Solar'], 'Se ve como una franja blanca en noches muy oscuras.'],
     ['¿Cuánto tarda la Tierra en dar una vuelta al Sol?', ['Un año', 'Un día', 'Un mes', 'Una semana'], 'En dar una vuelta sobre sí misma tarda un día.'],
     ['¿Cómo se llama la cría de la oveja?', ['Cordero', 'Ternero', 'Potro', 'Cabrito'], 'El ternero es la cría de la vaca.'],
+    ['¿Por dónde absorbe agua del suelo una planta?', ['Por la raíz', 'Por las flores', 'Por las hojas', 'Por el fruto'], 'La raíz también la sujeta para que no se caiga.'],
+    ['¿Qué tipo de animal es la tortuga?', ['Un reptil', 'Un anfibio', 'Un mamífero', 'Un insecto'], 'Su caparazón forma parte del esqueleto.'],
+    ['¿En qué estado está el hielo?', ['Sólido', 'Líquido', 'Gaseoso', 'Ninguno de ellos'], 'Flota porque pesa menos que la misma cantidad de agua líquida.'],
+    ['¿Cuánto tarda la Tierra en dar una vuelta sobre sí misma?', ['Un día', 'Una hora', 'Un mes', 'Un año'], 'Por eso hay día y noche.'],
   ],
   medium: [
     ['¿En qué isla está el Gran Telescopio Canarias?', ['La Palma', 'Tenerife', 'El Hierro', 'Gran Canaria'], 'Su espejo mide 10,4 metros de diámetro.'],
@@ -75,6 +79,10 @@ export default {
     ['¿Qué músculo que usamos para respirar está bajo los pulmones?', ['El diafragma', 'El bíceps', 'El trapecio', 'El gemelo'], 'Cuando se contrae solo, tenemos hipo.'],
     ['¿Quién formuló la ley de la gravitación universal?', ['Isaac Newton', 'Galileo Galilei', 'Johannes Kepler', 'Stephen Hawking'], 'Dicen que se le ocurrió al ver caer una manzana.'],
     ['¿Con qué gas se llenan los globos que flotan?', ['Helio', 'Oxígeno', 'Nitrógeno', 'Dióxido de carbono'], 'Es más ligero que el aire.'],
+    ['¿De qué elemento es el símbolo Na?', ['Sodio', 'Nitrógeno', 'Níquel', 'Neón'], 'Con el cloro forma la sal de cocina.'],
+    ['¿Qué parte del ojo es la que tiene color?', ['El iris', 'La pupila', 'La retina', 'La córnea'], 'La pupila es el agujero negro del centro.'],
+    ['¿Cuánto tarda en llegarnos la luz del Sol?', ['Unos 8 minutos', 'Un segundo', 'Una hora', 'Un día entero'], 'El Sol está a unos 150 millones de kilómetros.'],
+    ['¿Qué órganos limpian la sangre y fabrican la orina?', ['Los riñones', 'Los pulmones', 'Los intestinos', 'Las glándulas salivales'], 'Tenemos dos, pero se puede vivir con uno.'],
   ],
   hard: [
     ['¿Qué estudió Ramón y Cajal para ganar el Nobel?', ['El sistema nervioso', 'La penicilina', 'La radiactividad', 'El ADN'], 'Lo ganó en 1906, compartido con Camillo Golgi.'],
@@ -113,5 +121,9 @@ export default {
     ['¿Quién propuso en 1912 que los continentes se mueven?', ['Alfred Wegener', 'Charles Lyell', 'James Hutton', 'Ernest Rutherford'], 'Lo llamó «deriva continental».'],
     ['¿Qué enfermedad sufrían los marineros por falta de vitamina C?', ['Escorbuto', 'Raquitismo', 'Malaria', 'Gota'], 'Se curaba comiendo naranjas y limones.'],
     ['¿De qué elemento es el símbolo Ag?', ['Plata', 'Oro', 'Argón', 'Aluminio'], 'Viene del latín «argentum».'],
+    ['¿Quién descubrió las cuatro lunas más grandes de Júpiter en 1610?', ['Galileo Galilei', 'Johannes Kepler', 'Isaac Newton', 'Tycho Brahe'], 'Las vio con un telescopio que fabricó él mismo.'],
+    ['¿Cuál es el elemento más abundante del universo?', ['El hidrógeno', 'El oxígeno', 'El helio', 'El carbono'], 'El Sol está hecho sobre todo de él.'],
+    ['¿Qué partícula del átomo descubrió James Chadwick en 1932?', ['El neutrón', 'El protón', 'El electrón', 'El fotón'], 'Se llama así porque no tiene carga eléctrica.'],
+    ['¿Qué pH tiene el agua pura a 25 grados?', ['7', '0', '5', '10'], 'Por debajo de ese número es ácido y por encima, básico.'],
   ],
 };

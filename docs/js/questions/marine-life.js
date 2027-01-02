@@ -33,6 +33,10 @@ export default {
     ['¿Cuántos brazos tienen casi todas las estrellas de mar?', ['5', '3', '8', '12'], 'No tienen sangre: por dentro les circula agua de mar.'],
     ['¿Qué animal es este?', ['Una morsa', 'Una foca', 'Un manatí', 'Un león marino'], 'Usa los colmillos para ayudarse a subir al hielo.', 'photos/walrus.webp'],
     ['¿Qué animal es este?', ['Un erizo de mar', 'Una esponja', 'Un pez globo', 'Una ostra'], 'Se mueve con cientos de patitas acabadas en ventosa.', 'photos/sea-urchin.webp'],
+    ['¿Cuántas pinzas tiene un cangrejo?', ['2', '4', '6', '8'], 'Con las otras ocho patas camina o nada.'],
+    ['¿Qué respiran las ballenas?', ['Aire', 'Agua', 'Burbujas', 'Nada, aguantan siempre'], 'El chorro que sueltan es su aliento al salir a la superficie.'],
+    ['¿Qué cubre el cuerpo de casi todos los peces?', ['Escamas', 'Pelo', 'Plumas', 'Caparazón'], 'En muchas se ven anillos que ayudan a saber su edad.'],
+    ['¿Qué pescado de lata se le suele echar a la ensaladilla?', ['Atún', 'Bacalao', 'Salmón', 'Lenguado'], 'Vivo es un nadador rapidísimo que cruza océanos.'],
   ],
   medium: [
     ['¿Cuántos huesos tiene un tiburón?', ['Ninguno', 'Unos 50', 'Unos 200', 'Más de 1.000'], 'Su esqueleto es de cartílago, como nuestras orejas.'],
@@ -67,6 +71,10 @@ export default {
     ['¿Qué pasa cuando a un tiburón se le cae un diente?', ['Le sale otro', 'Se queda sin él', 'Deja de cazar', 'Cambia de comida'], 'Puede gastar miles a lo largo de su vida.'],
     ['¿Qué animal es este?', ['Una sepia', 'Un pulpo', 'Una medusa', 'Una babosa de mar'], 'En Canarias se le dice choco. Cambia de color en un instante.', 'photos/cuttlefish.webp'],
     ['¿Qué marisco es este?', ['Un percebe', 'Un mejillón', 'Una navaja', 'Una lapa'], 'Es un crustáceo, como los cangrejos. Crece donde más rompen las olas.', 'photos/goose-barnacle.webp'],
+    ['¿Cómo se llama la bolsa de aire que ayuda a flotar a muchos peces?', ['Vejiga natatoria', 'Espiráculo', 'Branquia', 'Aleta dorsal'], 'Los tiburones no la tienen: si no nadan, se hunden.'],
+    ['¿Cómo se llama un pez recién nacido?', ['Alevín', 'Renacuajo', 'Gazapo', 'Polluelo'], 'Por eso llaman alevines a los niños en algunos deportes.'],
+    ['¿Qué tipo de animal es el krill?', ['Un crustáceo', 'Un pez', 'Un molusco', 'Una medusa'], 'Es pariente de las gambas y vive en grupos inmensos.'],
+    ['¿Qué marisco se pega a las rocas con unos hilos que llama la gente «barbas»?', ['El mejillón', 'La almeja', 'El berberecho', 'La navaja'], 'Son tan fuertes que aguantan los golpes del mar.'],
   ],
   hard: [
     ['¿Qué es en realidad el cuerno del narval?', ['Un diente', 'Un hueso', 'Una aleta', 'Un mechón de pelo duro'], 'Crece en espiral y puede pasar de los dos metros.'],
@@ -101,5 +109,9 @@ export default {
     ['¿Qué es la «nieve marina»?', ['Restos que caen hacia el fondo', 'Hielo que flota', 'Espuma de las olas', 'Sal que se seca en las rocas'], 'Alimenta a muchos animales de las profundidades.'],
     ['¿Cómo se llama este animal, que a veces llega a las playas?', ['Carabela portuguesa', 'Medusa luna', 'Medusa huevo frito', 'Anémona de mar'], 'No es una medusa. Su picadura duele mucho, incluso cuando está en la orilla.', 'photos/man-o-war.webp'],
     ['¿Cuánto puede medir este cangrejo con las patas abiertas?', ['Más de 3 metros', 'Medio metro', '1 metro', 'Más de 8 metros'], 'Es el cangrejo gigante japonés, que vive en aguas profundas.', 'photos/spider-crab.webp'],
+    ['¿Cuál es el pez con huesos más largo del mundo?', ['El pez remo', 'El pez espada', 'El congrio', 'El atún rojo'], 'Mide varios metros y seguramente inspiró leyendas de serpientes marinas.'],
+    ['¿Qué pez que da descargas dio nombre a un arma submarina?', ['El torpedo', 'La rémora', 'El pez sable', 'La lamprea'], 'Es un tipo de raya. Los romanos usaban sus descargas contra el dolor.'],
+    ['¿De qué viven los animales de las chimeneas submarinas, donde no hay luz?', ['De bacterias', 'De algas', 'De lava', 'De sal'], 'Esas bacterias sacan energía de lo que sale de la Tierra.'],
+    ['¿Cómo se llama el tiburón gigante que se extinguió hace más de tres millones de años?', ['Megalodón', 'Mosasaurio', 'Plesiosaurio', 'Leviatán'], 'Sus dientes eran tan grandes como una mano.'],
   ],
 };

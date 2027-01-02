@@ -35,6 +35,10 @@ export default {
     ['¿Qué país colonizó Brasil?', ['Portugal', 'Francia', 'Países Bajos', 'Inglaterra'], 'Por eso allí se habla portugués.'],
     ['¿Quién lideró la Revolución cubana que triunfó en 1959?', ['Fidel Castro', 'Hugo Chávez', 'Simón Bolívar', 'Emiliano Zapata'], 'A su lado luchó el Che Guevara.'],
     ['¿En qué siglo cayó el muro de Berlín?', ['En el XX', 'En el XIX', 'En el XVIII', 'En el XXI'], 'El siglo XX va de 1901 a 2000.'],
+    ['¿Para qué se construyeron las pirámides de Egipto?', ['Como tumbas', 'Como graneros', 'Como palacios', 'Como faros'], 'La de Keops fue el edificio más alto del mundo durante miles de años.'],
+    ['¿Con qué se movían las primeras locomotoras?', ['Con vapor', 'Con gasolina', 'Con electricidad', 'Con viento'], 'Quemaban carbón para calentar el agua.'],
+    ['¿Cómo se llamaban los guerreros medievales con armadura y a caballo?', ['Caballeros', 'Gladiadores', 'Legionarios', 'Mosqueteros'], 'Antes de serlo, aprendían trabajando como escuderos.'],
+    ['¿En qué ciudad estaban las Torres Gemelas, atacadas en 2001?', ['Nueva York', 'Washington', 'Chicago', 'Boston'], 'Fue el 11 de septiembre.'],
   ],
   medium: [
     ['¿Quién fue el primer ser humano en viajar al espacio?', ['Yuri Gagarin', 'Neil Armstrong', 'Alan Shepard', 'John Glenn'], 'Dio una vuelta a la Tierra en abril de 1961.'],
@@ -76,6 +80,10 @@ export default {
     ['¿En qué país nació el Che Guevara?', ['Argentina', 'Cuba', 'Bolivia', 'México'], 'Nació en Rosario y era médico.'],
     ['¿Qué enfrentó al norte y al sur de Estados Unidos entre 1861 y 1865?', ['La guerra de Secesión', 'La guerra de Independencia', 'La Guerra Fría', 'La guerra de Vietnam'], 'Al acabar se abolió la esclavitud en todo el país.'],
     ['¿A quién llaman «el Libertador» en Venezuela?', ['Simón Bolívar', 'José de San Martín', 'Francisco de Miranda', 'Antonio José de Sucre'], 'Bolivia se llama así por él.'],
+    ['¿En qué país nació Adolf Hitler?', ['Austria', 'Alemania', 'Suiza', 'Hungría'], 'No tuvo la nacionalidad alemana hasta 1932.'],
+    ['¿Qué navegante inglés murió en Hawái en 1779?', ['James Cook', 'Francis Drake', 'Walter Raleigh', 'Henry Hudson'], 'Había hecho tres grandes viajes por el Pacífico.'],
+    ['¿Qué dos países lucharon por las Malvinas en 1982?', ['Argentina y Reino Unido', 'Chile y Argentina', 'España y Reino Unido', 'Brasil y Uruguay'], 'La guerra duró unos dos meses y medio.'],
+    ['¿En qué año terminó la Primera Guerra Mundial?', ['1918', '1914', '1921', '1925'], 'El alto el fuego llegó el 11 de noviembre, a las once.'],
   ],
   hard: [
     ['¿Qué matemático inglés ayudó a descifrar la máquina Enigma de los nazis?', ['Alan Turing', 'Charles Babbage', 'Bertrand Russell', 'George Boole'], 'Es uno de los padres de la informática.'],
@@ -113,5 +121,9 @@ export default {
     ['¿Quién fue el primer emperador de la China unificada?', ['Qin Shi Huang', 'Kublai Kan', 'Confucio', 'Sun Yat-sen'], 'Los guerreros de terracota custodian su tumba.'],
     ['¿Contra qué país luchó el Reino Unido en las guerras del Opio?', ['China', 'India', 'Japón', 'Afganistán'], 'Tras la primera, China le cedió la isla de Hong Kong.'],
     ['¿Qué muro fronterizo mandó levantar un emperador romano en el norte de Inglaterra?', ['El de Adriano', 'El de Trajano', 'El de César', 'El de Nerón'], 'Se empezó hacia el año 122.'],
+    ['¿Qué mujer faraón mandó construir el templo de Deir el-Bahari?', ['Hatshepsut', 'Nefertari', 'Cleopatra', 'Tiye'], 'En muchas estatuas aparece con barba postiza.'],
+    ['¿Quién fue el primer canciller del Imperio alemán?', ['Otto von Bismarck', 'Guillermo II', 'Paul von Hindenburg', 'Konrad Adenauer'], 'Lo llamaban «el Canciller de Hierro».'],
+    ['¿Qué ciudad soviética resistió un cerco de casi 900 días?', ['Leningrado', 'Stalingrado', 'Moscú', 'Kiev'], 'Hoy se llama San Petersburgo.'],
+    ['¿Qué dos ciudades se enfrentaron en las guerras púnicas?', ['Roma y Cartago', 'Atenas y Esparta', 'Roma y Atenas', 'Troya y Micenas'], 'Hubo tres y acabaron en el año 146 antes de Cristo.'],
   ],
 };

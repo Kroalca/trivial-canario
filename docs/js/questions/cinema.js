@@ -31,6 +31,10 @@ export default {
     ['¿Cómo se llama el niño que se queda «Solo en casa»?', ['Kevin', 'Elliott', 'Matilda', 'Charlie'], 'Lo interpretaba Macaulay Culkin.'],
     ['¿Cómo se llama el hada de Peter Pan?', ['Campanilla', 'Maléfica', 'Wendy', 'Aurora'], 'Brilla y deja polvo de hadas.'],
     ['¿Dónde vive Bob Esponja?', ['En una piña', 'En una concha', 'En un barco hundido', 'En una roca'], 'Está en Fondo de Bikini.'],
+    ['¿Qué princesa de Disney tiene el pelo larguísimo y mágico?', ['Rapunzel', 'Ariel', 'Bella', 'Mulán'], 'La película se llama «Enredados».'],
+    ['¿Qué animal es Baloo, el de «El libro de la selva»?', ['Un oso', 'Una pantera', 'Un tigre', 'Un mono'], 'La pantera es Bagheera y el tigre, Shere Khan.'],
+    ['¿Qué quiere hacer E. T. durante toda la película?', ['Volver a su casa', 'Conquistar la Tierra', 'Encontrar un tesoro', 'Ser actor'], 'Su frase más famosa es «Mi casa, teléfono».'],
+    ['¿Qué robot bajito y con ruedas sale en «La guerra de las galaxias»?', ['R2-D2', 'C-3PO', 'Wall-E', 'Terminator'], 'Habla con pitidos, y su compañero dorado lo traduce.'],
   ],
   medium: [
     ['¿Quién dirigió «Todo sobre mi madre»?', ['Pedro Almodóvar', 'Alejandro Amenábar', 'Fernando Trueba', 'Isabel Coixet'], 'Ganó el Óscar a la mejor película de habla no inglesa.'],
@@ -65,6 +69,10 @@ export default {
     ['¿De qué planeta viene Superman?', ['Krypton', 'Vulcano', 'Tatooine', 'Asgard'], 'La kriptonita lo debilita.'],
     ['¿A qué se dedica el protagonista de la serie «House»?', ['Es médico', 'Es abogado', 'Es policía', 'Es arquitecto'], 'Lo interpretaba Hugh Laurie.'],
     ['¿Quién interpreta a Katniss en «Los juegos del hambre»?', ['Jennifer Lawrence', 'Shailene Woodley', 'Kristen Stewart', 'Anne Hathaway'], 'Su arma favorita es el arco.'],
+    ['¿Quién dirigió «Eduardo Manostijeras»?', ['Tim Burton', 'Wes Anderson', 'Robert Zemeckis', 'Terry Gilliam'], 'También hizo «Bitelchús» y «Big Fish».'],
+    ['¿Qué actor protagoniza las películas de «Misión imposible»?', ['Tom Cruise', 'Brad Pitt', 'Matt Damon', 'Bruce Willis'], 'Es famoso por rodar él mismo las escenas peligrosas.'],
+    ['¿Qué actriz protagoniza «Pretty Woman»?', ['Julia Roberts', 'Meg Ryan', 'Sandra Bullock', 'Demi Moore'], 'Su pareja en la película es Richard Gere.'],
+    ['¿Quién creó a los Simpson?', ['Matt Groening', 'Seth MacFarlane', 'Walt Disney', 'Trey Parker'], 'Les puso los nombres de sus propios padres y hermanas.'],
   ],
   hard: [
     ['¿Con qué película ganó el Óscar Alejandro Amenábar?', ['Mar adentro', 'Los otros', 'Tesis', 'Ágora'], 'Cuenta la historia de Ramón Sampedro.'],
@@ -96,5 +104,9 @@ export default {
     ['¿Quién dirigió «Los siete samuráis»?', ['Akira Kurosawa', 'Yasujiro Ozu', 'Hayao Miyazaki', 'Takeshi Kitano'], '«Los siete magníficos» es su versión del Oeste.'],
     ['¿Qué actriz protagonizó «Amélie»?', ['Audrey Tautou', 'Marion Cotillard', 'Juliette Binoche', 'Léa Seydoux'], 'Trabaja de camarera en un café de Montmartre.'],
     ['¿Quién dirigió «Metrópolis», de 1927?', ['Fritz Lang', 'F. W. Murnau', 'Charlie Chaplin', 'Serguéi Eisenstein'], 'Es una película muda alemana sobre una ciudad del futuro.'],
+    ['¿Quién dirigió «El sexto sentido»?', ['M. Night Shyamalan', 'David Fincher', 'Wes Craven', 'John Carpenter'], 'La frase más famosa es «En ocasiones veo muertos».'],
+    ['¿Quién dirigió «La dolce vita»?', ['Federico Fellini', 'Vittorio De Sica', 'Roberto Rossellini', 'Luchino Visconti'], 'De un personaje suyo, Paparazzo, viene «paparazzi».'],
+    ['¿Qué actor protagonizó «Lawrence de Arabia»?', ['Peter O’Toole', 'Omar Sharif', 'Alec Guinness', 'Richard Burton'], 'Muchas escenas se rodaron en Almería y Sevilla.'],
+    ['¿Quién dirigió «Alguien voló sobre el nido del cuco»?', ['Miloš Forman', 'Roman Polanski', 'Sidney Lumet', 'Francis Ford Coppola'], 'Años después dirigió «Amadeus».'],
   ],
 };

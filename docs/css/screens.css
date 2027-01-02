@@ -91,7 +91,6 @@
 /* Final */
 .final { margin-block: auto; padding-block: 1rem; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1.1rem; }
 .final .fan { padding-block: .5rem 1rem; }
-.final .fan .playing-card { width: clamp(4.5rem, 8vw, 6rem); margin-inline: -.5rem; }
 .final .fan .playing-card > span:last-child { display: none; }
 .final h1 { font-size: clamp(2.5rem, 7vw, 4.75rem); text-align: center; overflow-wrap: anywhere; }
 .standings { width: min(36rem, 100%); display: grid; gap: .4rem; }
@@ -122,6 +121,5 @@
   .question h1 { margin-block: .8rem 1.1rem; }
   .picture { height: clamp(8rem, 22vh, 14rem); margin-top: .8rem; }
   .topic .artwork { width: 3.25rem; }
-  .final .fan .playing-card { width: 3.75rem; margin-inline: -1.16rem; }
   .fact { flex-direction: column; align-items: stretch; gap: 1rem; margin-top: 1rem; }
 }

@@ -57,6 +57,10 @@ export default {
     ['¿Quién canta «Firework»?', ['Katy Perry', 'Lady Gaga', 'Rihanna', 'Kesha'], 'También canta «Roar».'],
     ['¿De qué país es Karol G?', ['Colombia', 'México', 'Puerto Rico', 'Venezuela'], 'Canta «Tusa» con Nicki Minaj.'],
     ['¿Qué grupo canta «Rosas»?', ['La Oreja de Van Gogh', 'El Canto del Loco', 'Amaral', 'Estopa'], 'La cantaba Amaia Montero.'],
+    ['¿Con qué se toca normalmente una batería?', ['Con baquetas', 'Con un arco', 'Con una púa', 'Con un fuelle'], 'El bombo se toca con el pie, con un pedal.'],
+    ['¿Quién canta «Happy», la de «Gru 2»?', ['Pharrell Williams', 'Bruno Mars', 'Justin Timberlake', 'Will Smith'], 'El vídeo original duraba 24 horas.'],
+    ['¿Quién canta «Hello», de 2015?', ['Adele', 'Rihanna', 'Beyoncé', 'Dua Lipa'], 'Es británica y nació en Londres.'],
+    ['¿Quién canta «Halo» y «Single Ladies»?', ['Beyoncé', 'Rihanna', 'Alicia Keys', 'Shakira'], 'Está casada con el rapero Jay-Z.'],
   ],
   medium: [
     ['¿Con qué productor argentino grabó Quevedo «Quédate»?', ['Bizarrap', 'Duki', 'Tainy', 'Nicki Nicole'], 'Fue una de las canciones más escuchadas del verano de 2022.'],
@@ -112,6 +116,10 @@ export default {
     ['¿De qué país eran Daft Punk, los del casco de robot?', ['Francia', 'Alemania', 'Estados Unidos', 'Bélgica'], 'Se separaron en 2021.'],
     ['¿Qué grupo canta «In the End»?', ['Linkin Park', 'Limp Bizkit', 'Green Day', 'Evanescence'], 'Es del disco «Hybrid Theory».'],
     ['¿Cómo se llama la voz femenina más aguda?', ['Soprano', 'Contralto', 'Mezzosoprano', 'Tenor'], 'La contralto es la más grave.'],
+    ['¿Quién canta «La incondicional»?', ['Luis Miguel', 'Chayanne', 'Ricky Martin', 'Cristian Castro'], 'Lo llaman «el Sol de México».'],
+    ['¿Qué grupo canta «Devuélveme a mi chica»?', ['Hombres G', 'Los Secretos', 'Duncan Dhu', 'Radio Futura'], 'Es la canción del «sufre, mamón».'],
+    ['¿Qué grupo canta «Californication»?', ['Red Hot Chili Peppers', 'Green Day', 'Pearl Jam', 'Foo Fighters'], 'Es de 1999 y ellos son de Los Ángeles.'],
+    ['¿Quién canta «Someone You Loved»?', ['Lewis Capaldi', 'Sam Smith', 'Ed Sheeran', 'James Blunt'], 'Es escocés.'],
   ],
   hard: [
     ['¿Quién compuso «Las cuatro estaciones»?', ['Antonio Vivaldi', 'Wolfgang Amadeus Mozart', 'Johann Sebastian Bach', 'Giuseppe Verdi'], 'Era sacerdote y lo apodaban «el cura rojo» por su pelo.'],
@@ -164,5 +172,9 @@ export default {
     ['¿Qué grupo canta «Don’t Stop Believin’»?', ['Journey', 'Foreigner', 'Toto', 'Boston'], 'Suena en la última escena de «Los Soprano».'],
     ['¿Quién canta «Piano Man»?', ['Billy Joel', 'Elton John', 'Randy Newman', 'Barry Manilow'], 'Se inspiró en cuando tocaba en un bar de Los Ángeles.'],
     ['¿Qué grupo canta «Boys Don’t Cry»?', ['The Cure', 'The Smiths', 'Joy Division', 'Depeche Mode'], 'Su cantante es Robert Smith.'],
+    ['¿Quién compuso «El Mesías», el del famoso «Aleluya»?', ['Händel', 'Bach', 'Haydn', 'Vivaldi'], 'Lo escribió en poco más de tres semanas, en 1741.'],
+    ['¿Quién compuso «La consagración de la primavera»?', ['Ígor Stravinski', 'Serguéi Prokófiev', 'Claude Debussy', 'Serguéi Rajmáninov'], 'Su estreno en París, en 1913, acabó en un gran alboroto.'],
+    ['¿Quién compuso la ópera «Tosca»?', ['Giacomo Puccini', 'Giuseppe Verdi', 'Georges Bizet', 'Gaetano Donizetti'], 'También compuso «La bohème» y «Turandot».'],
+    ['¿Qué grupo canta «London Calling»?', ['The Clash', 'Sex Pistols', 'The Jam', 'Ramones'], 'En la portada del disco, el bajista rompe su bajo contra el suelo.'],
   ],
 };

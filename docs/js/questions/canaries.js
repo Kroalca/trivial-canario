@@ -44,6 +44,10 @@ export default {
     ['¿Cuántas islas habitadas tiene Canarias, contando La Graciosa?', ['8', '7', '9', '10'], 'La Graciosa pertenece al municipio de Teguise, en Lanzarote.'],
     ['¿Qué ciudad es famosa por la Gala Drag Queen de su carnaval?', ['Las Palmas de Gran Canaria', 'La Laguna', 'Arrecife', 'Puerto del Rosario'], 'Se celebra desde 1998.'],
     ['¿Dónde viven las lapas que se comen con mojo?', ['Pegadas a las rocas', 'Enterradas en la arena', 'En los barrancos', 'En alta mar'], 'Se sirven a la plancha, en la misma concha.'],
+    ['¿En qué isla está la ciudad de Telde?', ['Gran Canaria', 'Tenerife', 'La Palma', 'Fuerteventura'], 'Es la segunda ciudad más poblada de la isla.'],
+    ['¿Cuál es la isla más grande de Canarias?', ['Tenerife', 'Fuerteventura', 'Gran Canaria', 'Lanzarote'], 'Mide algo más de 2.000 kilómetros cuadrados.'],
+    ['¿En qué isla está Los Cristianos?', ['Tenerife', 'Gran Canaria', 'Lanzarote', 'La Gomera'], 'De su puerto salen barcos a La Gomera.'],
+    ['¿Por qué muchas playas canarias tienen la arena negra?', ['Porque viene de lava', 'Porque está sucia', 'Porque tiene carbón', 'Porque la pintaron'], 'El mar va rompiendo la roca volcánica en granitos.'],
   ],
   medium: [
     ['¿Qué artista ideó los Jameos del Agua, en Lanzarote?', ['César Manrique', 'Óscar Domínguez', 'Martín Chirino', 'Néstor de la Torre'], 'Manrique nació en Arrecife en 1919 y marcó el paisaje de toda la isla.'],
@@ -103,6 +107,10 @@ export default {
     ['¿En qué isla está el caserío de Masca?', ['Tenerife', 'La Gomera', 'La Palma', 'Gran Canaria'], 'De allí sale un barranco que baja hasta el mar.'],
     ['¿En qué isla está el barranco de Guayadeque?', ['Gran Canaria', 'Tenerife', 'La Palma', 'Fuerteventura'], 'Tiene casas, una ermita y restaurantes dentro de cuevas.'],
     ['¿Cómo se llama el volcán que nació en La Palma en 2021?', ['Tajogaite', 'Teneguía', 'San Antonio', 'Chinyero'], 'Estuvo en erupción 85 días.'],
+    ['¿En qué isla está el pueblo de Tejeda?', ['Gran Canaria', 'Tenerife', 'La Gomera', 'El Hierro'], 'Es famoso por sus dulces de almendra.'],
+    ['¿En qué isla están San Andrés y Sauces?', ['La Palma', 'Tenerife', 'La Gomera', 'Lanzarote'], 'Allí están el Charco Azul y el bosque de Los Tilos.'],
+    ['¿Desde qué mirador de Lanzarote se ve La Graciosa?', ['El mirador del Río', 'El mirador de Masca', 'El mirador de la Peña', 'El mirador de Abrante'], 'Lo diseñó César Manrique, escondido en la roca.'],
+    ['¿En qué isla está La Restinga, famosa para bucear?', ['El Hierro', 'La Gomera', 'Fuerteventura', 'Lanzarote'], 'Es el pueblo situado más al sur de España.'],
   ],
   hard: [
     ['¿Cómo se llamaban los antiguos pobladores de El Hierro?', ['Bimbaches', 'Majos', 'Benahoaritas', 'Gomeros'], 'Los majos vivían en Lanzarote y Fuerteventura, y los benahoaritas en La Palma.'],
@@ -173,5 +181,9 @@ export default {
     ['¿Cuál es el punto más alto de Lanzarote?', ['Peñas del Chache', 'Montaña Blanca', 'Pico de la Zarza', 'Malpaso'], 'Mide unos 670 metros y está en el macizo de Famara.'],
     ['¿Cuál es la montaña más alta de Fuerteventura?', ['Pico de la Zarza', 'Tindaya', 'Peñas del Chache', 'Pico de las Nieves'], 'Mide unos 800 metros y está en Jandía.'],
     ['¿Qué escultor canario hizo «Lady Harimaguada», en Las Palmas?', ['Martín Chirino', 'César Manrique', 'Eduardo Chillida', 'Tony Gallardo'], 'También hizo muchas espirales de hierro forjado.'],
+    ['¿Cuánto mide el Roque de los Muchachos, en La Palma?', ['Unos 2.400 metros', 'Unos 1.500 metros', 'Unos 3.000 metros', 'Unos 1.900 metros'], 'Arriba hay uno de los observatorios más importantes del mundo.'],
+    ['¿Cuál es el punto más alto de La Gomera?', ['El Alto de Garajonay', 'El Roque de Agando', 'La Fortaleza de Chipude', 'El Roque Cano'], 'Mide casi 1.500 metros.'],
+    ['¿A qué isla llamaban Erbania?', ['Fuerteventura', 'Lanzarote', 'La Gomera', 'El Hierro'], 'Antes de la conquista estaba dividida en dos reinos: Maxorata y Jandía.'],
+    ['¿En qué isla está la cueva de Belmaco, con grabados aborígenes?', ['La Palma', 'Gran Canaria', 'Tenerife', 'La Gomera'], 'Allí vivieron los benahoaritas, los antiguos palmeros.'],
   ],
 };

@@ -33,6 +33,10 @@ export default {
     ['¿De qué color es Pikachu?', ['Amarillo', 'Azul', 'Rojo', 'Verde'], 'Es de tipo eléctrico.'],
     ['¿Qué villano con caparazón es el enemigo de Mario?', ['Bowser', 'Wario', 'Donkey Kong', 'Toad'], 'Casi siempre acaba secuestrando a Peach.'],
     ['¿Qué consola de Nintendo se juega en la tele o en la mano desde 2017?', ['Switch', 'Wii U', 'GameCube', 'Game Boy Advance'], 'Sus mandos se llaman Joy-Con.'],
+    ['¿Qué recoge Sonic mientras corre?', ['Anillos', 'Monedas', 'Estrellas', 'Bananas'], 'Si lleva alguno, no pierde la vida cuando lo golpean.'],
+    ['¿Qué personaje rosa de Nintendo se traga a sus enemigos?', ['Kirby', 'Yoshi', 'Peach', 'Jigglypuff'], 'Después copia sus poderes.'],
+    ['¿De qué color es la gorra de Mario?', ['Roja', 'Verde', 'Azul', 'Amarilla'], 'Luigi es el de la gorra verde.'],
+    ['¿Qué controlas en «Los Sims»?', ['La vida de unas personas', 'Un equipo de fútbol', 'Un avión', 'Un ejército'], 'Tienen que comer, dormir, trabajar y hasta ir al baño.'],
   ],
   medium: [
     ['¿Cómo se llama el héroe de «The Legend of Zelda»?', ['Link', 'Zelda', 'Ganon', 'Epona'], 'Mucha gente cree que Zelda es él, pero Zelda es la princesa.'],
@@ -68,6 +72,10 @@ export default {
     ['¿Quién es el protagonista de «Guardianes de la Noche» («Kimetsu no Yaiba»)?', ['Tanjiro', 'Eren', 'Ichigo', 'Gon'], 'Su hermana Nezuko se convierte en demonio.'],
     ['¿Cuántos golpes necesita Saitama para ganar casi siempre?', ['Uno', 'Dos', 'Cien', 'Mil'], 'Es el protagonista de «One-Punch Man».'],
     ['¿Contra qué lucha Eren en su famoso anime?', ['Contra titanes', 'Contra vampiros', 'Contra robots', 'Contra zombis'], 'La serie es «Ataque a los titanes».'],
+    ['¿Qué personaje naranja de PlayStation rompe cajas girando?', ['Crash Bandicoot', 'Spyro', 'Rayman', 'Banjo'], 'Un bandicut es un marsupial de Australia.'],
+    ['¿Qué empresa creó «Fortnite»?', ['Epic Games', 'Rockstar', 'Ubisoft', 'Valve'], 'También hace el motor gráfico Unreal.'],
+    ['¿Quién es el príncipe de los saiyajins en «Dragon Ball»?', ['Vegeta', 'Freezer', 'Piccolo', 'Krilin'], 'Empezó como enemigo de Goku.'],
+    ['¿Qué Pokémon creó un grupo de científicos a partir de Mew?', ['Mewtwo', 'Ditto', 'Porygon', 'Gengar'], 'Es el número 150.'],
   ],
   hard: [
     ['¿Qué juego de Atari de 1972 imitaba una partida de tenis de mesa?', ['Pong', 'Breakout', 'Asteroids', 'Space Invaders'], 'Fue el primer gran éxito de las máquinas recreativas.'],
@@ -104,5 +112,9 @@ export default {
     ['¿Quién es el piloto protagonista de «Neon Genesis Evangelion»?', ['Shinji Ikari', 'Koji Kabuto', 'Amuro Ray', 'Kaneda'], 'Pilota el EVA-01.'],
     ['¿Quién dirigió la película «Akira»?', ['Katsuhiro Otomo', 'Hayao Miyazaki', 'Satoshi Kon', 'Mamoru Oshii'], 'También dibujó el manga original.'],
     ['¿Qué recreativa japonesa de 1978 ponía a disparar a filas de marcianos?', ['Space Invaders', 'Asteroids', 'Galaga', 'Defender'], 'Cuantos menos quedan, más rápido van.'],
+    ['¿Qué empresa creó «Street Fighter»?', ['Capcom', 'Konami', 'Namco', 'SNK'], 'También hizo «Mega Man» y «Resident Evil».'],
+    ['¿Quién creó «One Piece»?', ['Eiichiro Oda', 'Masashi Kishimoto', 'Tite Kubo', 'Akira Toriyama'], 'La publica desde 1997.'],
+    ['¿Qué estudio australiano hizo «Hollow Knight»?', ['Team Cherry', 'Moon Studios', 'Supergiant Games', 'Playdead'], 'Lo empezaron entre muy pocas personas.'],
+    ['¿Quién compuso la música de los primeros «Final Fantasy»?', ['Nobuo Uematsu', 'Koji Kondo', 'Yoko Shimomura', 'Akira Yamaoka'], 'Aprendió a tocar el piano él solo.'],
   ],
 };

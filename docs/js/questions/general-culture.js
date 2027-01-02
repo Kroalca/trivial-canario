@@ -37,6 +37,10 @@ export default {
     ['¿Qué color sale al mezclar pintura azul y amarilla?', ['Verde', 'Naranja', 'Morado', 'Marrón'], 'El naranja sale del rojo y el amarillo.'],
     ['¿Qué cataratas están entre Canadá y Estados Unidos?', ['Las del Niágara', 'Las de Iguazú', 'Las Victoria', 'El Salto Ángel'], 'Las de Iguazú están entre Argentina y Brasil.'],
     ['¿En qué país viven los canguros en libertad?', ['Australia', 'Sudáfrica', 'India', 'Brasil'], 'Las crías crecen dentro de la bolsa de la madre.'],
+    ['¿Cuál es la capital de Alemania?', ['Berlín', 'Múnich', 'Hamburgo', 'Fráncfort'], 'Durante la Guerra Fría estuvo dividida en dos.'],
+    ['¿Cuántos meses del año tienen 31 días?', ['7', '6', '5', '8'], 'Con los nudillos de la mano se recuerda cuáles son.'],
+    ['¿Qué aparato señala el norte?', ['La brújula', 'El barómetro', 'El termómetro', 'El cronómetro'], 'La aguja es un imán.'],
+    ['¿En qué país está Machu Picchu?', ['Perú', 'México', 'Bolivia', 'Chile'], 'Está a más de 2.400 metros de altura.'],
   ],
   medium: [
     ['¿Cuál es la capital de Australia?', ['Canberra', 'Sídney', 'Melbourne', 'Perth'], 'Se construyó a propósito, porque Sídney y Melbourne se disputaban la capital.'],
@@ -78,6 +82,10 @@ export default {
     ['¿En qué país está el Kilimanjaro?', ['Tanzania', 'Kenia', 'Etiopía', 'Uganda'], 'Es la montaña más alta de África.'],
     ['¿Cuántas casillas tiene un tablero de ajedrez?', ['64', '32', '81', '100'], 'Son ocho filas de ocho.'],
     ['¿Quién escribió la «Divina comedia»?', ['Dante Alighieri', 'Petrarca', 'Boccaccio', 'Maquiavelo'], 'Cuenta un viaje por el infierno, el purgatorio y el paraíso.'],
+    ['¿Cuál es la capital de Argentina?', ['Buenos Aires', 'Montevideo', 'Córdoba', 'Rosario'], 'A sus habitantes los llaman porteños.'],
+    ['¿Quién escribió «Drácula»?', ['Bram Stoker', 'Arthur Conan Doyle', 'H. G. Wells', 'Edgar Allan Poe'], 'Era irlandés y la publicó en 1897.'],
+    ['¿En qué país está el canal de Suez?', ['Egipto', 'Turquía', 'Israel', 'Arabia Saudí'], 'Une el Mediterráneo con el mar Rojo.'],
+    ['¿Quién escribió «La isla del tesoro»?', ['Robert Louis Stevenson', 'Julio Verne', 'Daniel Defoe', 'Emilio Salgari'], 'También escribió «El doctor Jekyll y el señor Hyde».'],
   ],
   hard: [
     ['¿Cuál es la capital de Mongolia?', ['Ulán Bator', 'Astaná', 'Taskent', 'Katmandú'], 'Es una de las capitales más frías del mundo.'],
@@ -115,5 +123,9 @@ export default {
     ['¿Cómo se llama el perro de tres cabezas que guarda el infierno griego?', ['Cerbero', 'Argos', 'Quimera', 'Minotauro'], 'Atraparlo fue el último de los doce trabajos de Hércules.'],
     ['¿Quién escribió «El retrato de Dorian Gray»?', ['Oscar Wilde', 'Charles Dickens', 'Robert Louis Stevenson', 'Henry James'], 'Es la única novela que publicó.'],
     ['¿En qué ciudad francesa celebra el Parlamento Europeo sus plenos?', ['Estrasburgo', 'París', 'Lyon', 'Niza'], 'Muchas de sus reuniones se hacen en Bruselas.'],
+    ['¿Cuál es la capital de Kenia?', ['Nairobi', 'Mombasa', 'Kampala', 'Adís Abeba'], 'Tiene un parque nacional con leones junto a la ciudad.'],
+    ['¿Quién escribió «El nombre de la rosa»?', ['Umberto Eco', 'Italo Calvino', 'Alessandro Manzoni', 'Luigi Pirandello'], 'Trata de unos crímenes en una abadía medieval.'],
+    ['¿Quién pintó «El nacimiento de Venus»?', ['Sandro Botticelli', 'Rafael', 'Tiziano', 'Caravaggio'], 'La diosa llega a la orilla sobre una concha.'],
+    ['¿En qué país está el salar de Uyuni?', ['Bolivia', 'Chile', 'Argentina', 'Perú'], 'Cuando llueve, parece un espejo gigante.'],
   ],
 };

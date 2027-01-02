@@ -39,6 +39,10 @@ export default {
     ['¿Qué se celebra el 12 de octubre?', ['La Fiesta Nacional', 'El Día del Trabajo', 'El Día de Todos los Santos', 'La Constitución'], 'Recuerda la llegada de Colón a América.'],
     ['¿Qué ciudad se llena de monumentos de cartón por las Fallas?', ['Valencia', 'Alicante', 'Murcia', 'Castellón'], 'Casi todos acaban quemados.'],
     ['¿Con qué país tienen frontera Ceuta y Melilla?', ['Marruecos', 'Argelia', 'Túnez', 'Mauritania'], 'Las dos están en la costa norte de África.'],
+    ['¿En qué ciudad está el Parque Güell?', ['Barcelona', 'Madrid', 'Valencia', 'Girona'], 'Lo diseñó Gaudí y lo protege una salamandra de mosaico.'],
+    ['¿Cuál es la capital de Aragón?', ['Zaragoza', 'Huesca', 'Teruel', 'Logroño'], 'Allí está la basílica del Pilar.'],
+    ['¿En qué ciudad está la Giralda?', ['Sevilla', 'Córdoba', 'Granada', 'Cádiz'], 'Es la torre de la catedral y antes fue de una mezquita.'],
+    ['¿De qué color son las franjas de arriba y de abajo de la bandera de España?', ['Rojas', 'Amarillas', 'Blancas', 'Moradas'], 'La franja amarilla es el doble de ancha.'],
   ],
   medium: [
     ['¿Cuál es el pico más alto de la península ibérica?', ['Mulhacén', 'Aneto', 'Torre Cerredo', 'Almanzor'], 'Está en Sierra Nevada, pero el Teide es más alto.'],
@@ -78,6 +82,10 @@ export default {
     ['¿Quién escribió «Platero y yo»?', ['Juan Ramón Jiménez', 'Antonio Machado', 'Miguel Hernández', 'Rafael Alberti'], 'Ganó el Nobel en 1956.'],
     ['¿Quién pintó los relojes blandos de «La persistencia de la memoria»?', ['Salvador Dalí', 'Joan Miró', 'Pablo Picasso', 'Juan Gris'], 'Está en el MoMA de Nueva York.'],
     ['¿Qué presidente del Gobierno estuvo más años seguidos en democracia?', ['Felipe González', 'José María Aznar', 'Mariano Rajoy', 'Adolfo Suárez'], 'Gobernó de 1982 a 1996.'],
+    ['¿Cuál es la capital de La Rioja?', ['Logroño', 'Haro', 'Calahorra', 'Burgos'], 'Su calle del Laurel es famosa por los pinchos.'],
+    ['¿Qué ciudad conserva entera su muralla medieval?', ['Ávila', 'Salamanca', 'Valladolid', 'Soria'], 'Mide unos dos kilómetros y medio y se puede pasear por arriba.'],
+    ['¿En qué ciudad está la universidad más antigua de España en activo?', ['Salamanca', 'Alcalá de Henares', 'Santiago de Compostela', 'Valladolid'], 'Se fundó en 1218.'],
+    ['¿Qué río forma un delta en la provincia de Tarragona?', ['El Ebro', 'El Llobregat', 'El Júcar', 'El Segura'], 'Allí se cultiva mucho arroz.'],
   ],
   hard: [
     ['¿En qué año fue la batalla de las Navas de Tolosa?', ['1212', '1085', '1340', '1492'], 'Castilla, Aragón y Navarra vencieron juntas a los almohades.'],
@@ -118,5 +126,9 @@ export default {
     ['¿Qué escultor hizo el «Peine del Viento», en San Sebastián?', ['Eduardo Chillida', 'Jorge Oteiza', 'Agustín Ibarrola', 'Pablo Gargallo'], 'De joven fue portero de la Real Sociedad.'],
     ['¿En qué año fracasó la Armada Invencible contra Inglaterra?', ['1588', '1571', '1605', '1492'], 'La había enviado Felipe II.'],
     ['¿Quién fue el primer español en ganar un Nobel, en 1904?', ['José Echegaray', 'Jacinto Benavente', 'Santiago Ramón y Cajal', 'Juan Ramón Jiménez'], 'Ganó el de Literatura, y además era ingeniero y matemático.'],
+    ['¿Quién escribió «Nada», el primer premio Nadal?', ['Carmen Laforet', 'Ana María Matute', 'Carmen Martín Gaite', 'Rosa Chacel'], 'Nació en Barcelona y se crio en Las Palmas.'],
+    ['¿Quién escribió «Niebla»?', ['Miguel de Unamuno', 'Pío Baroja', 'Azorín', 'Ramón Gómez de la Serna'], 'En 1924 lo desterraron a Fuerteventura.'],
+    ['¿Qué reina fue destronada en la revolución de 1868?', ['Isabel II', 'María Cristina', 'Juana I', 'Victoria Eugenia'], 'Se marchó a París, donde murió en 1904.'],
+    ['¿Quién pintó «El jardín de las delicias», que está en el Prado?', ['El Bosco', 'El Greco', 'Rubens', 'Tiziano'], 'Es de hacia 1500 y está lleno de seres extraños.'],
   ],
 };

@@ -39,6 +39,10 @@ export default {
     ['¿De qué país es típica la baguette?', ['Francia', 'Italia', 'Alemania', 'Bélgica'], 'Es Patrimonio Inmaterial de la Humanidad desde 2022.'],
     ['¿Con qué se hace el queso?', ['Con leche', 'Con huevos', 'Con harina', 'Con aceite'], 'Se cuaja la leche y se le quita el suero.'],
     ['¿Qué se pone en lo alto del árbol de Navidad?', ['Una estrella', 'Una vela', 'Un calcetín', 'Una bota'], 'Recuerda a la estrella de Belén.'],
+    ['¿Con qué se hace la tortilla francesa?', ['Con huevos', 'Con papas', 'Con harina', 'Con queso'], 'En Francia la llaman «omelette».'],
+    ['¿De qué fruta se hace la sidra?', ['De la manzana', 'De la uva', 'De la pera', 'De la cereza'], 'En Asturias se echa desde muy alto.'],
+    ['¿Qué se rompe a palos en los cumpleaños para que caigan caramelos?', ['Una piñata', 'Una tarta', 'Un jarrón', 'Un globo'], 'Es muy típica de México.'],
+    ['¿De qué cereal se hace normalmente el pan blanco?', ['De trigo', 'De arroz', 'De avena', 'De cebada'], 'La levadura hace que la masa suba.'],
   ],
   medium: [
     ['¿De qué isla es el queso majorero?', ['Fuerteventura', 'La Palma', 'El Hierro', 'Tenerife'], 'Se hace con leche de cabra y tiene denominación de origen.'],
@@ -79,6 +83,10 @@ export default {
     ['¿De qué se hace el falafel?', ['De garbanzos o habas', 'De carne picada', 'De arroz', 'De queso'], 'Son bolitas fritas típicas de Oriente Medio.'],
     ['¿Qué color se asocia a la buena suerte en China?', ['El rojo', 'El blanco', 'El negro', 'El azul'], 'En Año Nuevo se regala dinero en sobres de ese color.'],
     ['¿De qué ciudad son los pastéis de Belém?', ['Lisboa', 'Oporto', 'São Paulo', 'Coímbra'], 'Los hacían los monjes del monasterio de los Jerónimos.'],
+    ['¿De qué país es el döner kebab?', ['Turquía', 'Marruecos', 'Líbano', 'Irán'], '«Döner» significa que da vueltas.'],
+    ['¿De qué fruto seco es el ajoblanco?', ['De almendra', 'De nuez', 'De avellana', 'De pistacho'], 'Es una sopa fría andaluza, típica de Málaga.'],
+    ['¿De dónde es típica la sobrasada?', ['De las Baleares', 'De Galicia', 'De Murcia', 'De Navarra'], 'El color se lo da el pimentón.'],
+    ['¿Qué baile nació a orillas del Río de la Plata?', ['El tango', 'La salsa', 'La samba', 'La cumbia'], 'Lo comparten Argentina y Uruguay.'],
   ],
   hard: [
     ['¿Qué especia da el color amarillo al curri?', ['La cúrcuma', 'El comino', 'La canela', 'El clavo'], 'Mancha tanto que también se ha usado para teñir telas.'],
@@ -117,5 +125,9 @@ export default {
     ['¿Qué ingrediente dulce lleva el mole poblano?', ['Chocolate', 'Miel', 'Dulce de leche', 'Mermelada'], 'También lleva varios tipos de chile.'],
     ['¿En qué país se celebra el Año Nuevo con una gran batalla de agua en abril?', ['Tailandia', 'India', 'Japón', 'China'], 'La fiesta se llama Songkran.'],
     ['¿Qué día es el «Boxing Day» británico?', ['El 26 de diciembre', 'El 1 de enero', 'El 24 de diciembre', 'El 6 de enero'], 'Es tradicional que haya fútbol ese día.'],
+    ['¿De qué país es típica la injera, un pan blando y agrio?', ['Etiopía', 'Marruecos', 'Nigeria', 'Senegal'], 'Hace de plato y de cubierto a la vez.'],
+    ['¿Qué hortaliza lleva el tzatziki griego?', ['Pepino', 'Berenjena', 'Calabacín', 'Pimiento'], 'Se mezcla con yogur y ajo.'],
+    ['¿De qué pescado es el gravlax nórdico?', ['De salmón', 'De bacalao', 'De arenque', 'De trucha'], 'Se cura con sal, azúcar y eneldo.'],
+    ['¿De qué se hace hoy la polenta italiana?', ['De maíz', 'De trigo', 'De arroz', 'De papa'], 'Se parece un poco a un gofio cocido.'],
   ],
 };

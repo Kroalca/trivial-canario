@@ -92,6 +92,26 @@ const fish = frame(`
   <circle ${BLUE} cx="14" cy="26" r="5"/><circle ${WHITE} cx="26" cy="14" r="4"/>
   <path d="M8 108h104"/>`);
 
+const parrot = frame(`
+  <path ${YELLOW} d="M8 88h104v9H8z"/>
+  <path ${BLUE} d="M50 80l-10 32h11l6-10 5 10h9l-5-32z"/>
+  <path ${RED} d="M36 46c0-24 13-36 28-36 16 0 26 12 26 30 0 28-10 46-28 48-18-2-26-18-26-42z"/>
+  <path ${GREEN} d="M37 46c12-2 24 8 24 22 0 9-3 15-8 18-12-6-17-20-16-40z"/>
+  <path d="M42 58c7 1 12 5 14 11M43 69c5 1 8 4 10 8"/>
+  <path ${WHITE} d="M70 20c10-2 18 4 19 16-8 5-20 2-23-6 0-4 1-8 4-10z"/>
+  <path ${YELLOW} d="M87 24c13 0 18 10 11 24-4-6-9-9-13-10 4-4 4-9 2-14z"/>
+  <circle fill="var(--ink)" stroke="none" cx="77" cy="29" r="3.500"/>
+  <path d="M58 88v8M68 88v8"/>`);
+
+const openBook = frame(`
+  <path ${RED} d="M6 50l54 8 54-8v54l-54 8-54-8z"/>
+  <path ${WHITE} d="M60 54c-12-10-28-13-46-11v52c18-2 34 1 46 11z"/>
+  <path ${WHITE} d="M60 54c12-10 28-13 46-11v52c-18-2-34 1-46 11z"/>
+  <path d="M23 56c10 0 19 2 28 7M23 68c10 0 19 2 28 7M23 80c10 0 19 2 28 7M97 56c-10 0-19 2-28 7M97 68c-10 0-19 2-28 7"/>
+  <path ${YELLOW} d="M34 6h52c6 0 9 3 9 8v13c0 5-3 8-9 8H66l-9 11-2-11H34c-6 0-9-3-9-8V14c0-5 3-8 9-8z"/>
+  <path d="M38 16h44M38 26h28"/>
+  <path ${GREEN} d="M84 78h10v23l-5-5-5 5z"/>`);
+
 const bananas = frame(`
   <path ${YELLOW} d="M50 27c-34 8-50 42-34 68 3 5 10 4 10-2-2-24 10-43 33-55z"/>
   <path ${YELLOW} d="M56 27C34 50 30 82 48 106c4 5 11 2 10-4-5-22 1-44 13-64z"/>
@@ -137,6 +157,8 @@ export const TOPICS = {
   music: { name: 'Música', artwork: timple },
   science: { name: 'Ciencia y naturaleza', artwork: observatory },
   'marine-life': { name: 'Fauna marina', artwork: fish },
+  'land-animals': { name: 'Animales de tierra y aire', artwork: parrot },
+  sayings: { name: 'Refranes y palabras', artwork: openBook },
   customs: { name: 'Comida y costumbres', artwork: bananas },
   videogames: { name: 'Videojuegos y anime', artwork: gamepad },
   flags: { name: 'Banderas', artwork: flag },
