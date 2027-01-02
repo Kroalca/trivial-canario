@@ -26,19 +26,19 @@
 .artwork { display: block; width: 62%; }
 
 /* Fan of topics */
-.fan { display: flex; justify-content: center; padding-block: 1.25rem 2.5rem; }
+.fan { display: flex; justify-content: center; padding-block: 1.25rem 3.25rem; }
 .fan .playing-card {
-  --tilt: calc((var(--i) - var(--center)) * 4.3deg);
-  --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .32rem);
+  --tilt: calc((var(--i) - var(--center)) * 3.1deg);
+  --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .12rem);
   flex: 0 0 auto;
-  width: clamp(5.5rem, 13.3vw, 10.75rem);
+  width: clamp(4.4rem, 8.6vw, 7.8rem);
   aspect-ratio: 5 / 7.4;
-  margin-inline: calc(clamp(5.5rem, 13.3vw, 10.75rem) * -.05);
+  margin-inline: calc(clamp(4.4rem, 8.6vw, 7.8rem) * -.05);
   gap: .6rem;
   transform: translateY(var(--drop)) rotate(var(--tilt));
   animation: fan-out .9s var(--ease-out) backwards;
 }
-.fan .playing-card > span:last-child { max-width: 72%; min-height: 2.5em; font: 700 clamp(.7rem, 1.35vw, 1.1rem)/1.15 var(--font-display); display: grid; place-items: center; }
+.fan .playing-card > span:last-child { max-width: 72%; min-height: 2.5em; font: 700 clamp(.62rem, 1.1vw, .92rem)/1.15 var(--font-display); display: grid; place-items: center; }
 @keyframes fan-out { from { transform: translateX(calc((var(--center) - var(--i)) * 90%)) translateY(1rem) rotate(0); } }
 
 /* The turn's three cards */
@@ -73,7 +73,7 @@
   .notches.at-bottom { bottom: calc(.4rem - 2px); }
   .notches i { width: .5rem; }
   .fan { padding-block: .5rem 1.5rem; }
-  .fan .playing-card { --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .15rem); width: 4.75rem; margin-inline: -.85rem; border-radius: .7rem; }
+  .fan .playing-card { --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .06rem); width: 3.75rem; margin-inline: -1rem; border-radius: .7rem; }
   .fan .playing-card > span:last-child { display: none; }
   .card .playing-card { aspect-ratio: 5 / 9.2; padding-bottom: 1.25rem; }
   .card .artwork { margin-top: 1.25rem; }

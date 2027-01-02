@@ -1,10 +1,13 @@
 // Converts data saved by the first release, whose stored keys and ids were in Spanish.
 // The Spanish words below are that old format, not names used by the current code.
 const TOPIC_IDS = {
-  canarias: 'canaries', espana: 'spain', futbol: 'sports', espectaculo: 'entertainment',
+  canarias: 'canaries', espana: 'spain', futbol: 'sports',
   ciencia: 'science', costumbres: 'customs', videojuegos: 'videogames',
 };
+// The old film, TV and music topic was split in two, so its seen questions are forgotten.
 const LEVEL_IDS = { facil: 'easy', media: 'medium', dificil: 'hard' };
+
+const isKnownTopic = (id) => String(id).split('-')[0] in TOPIC_IDS;
 
 function convertId(id) {
   const [topic, level, index] = String(id).split('-');
@@ -22,6 +25,6 @@ export function convertLegacyData({ ajustes, vistas } = {}) {
         seconds: ajustes.segundos,
       },
     }),
-    ...(Array.isArray(vistas) && { seen: vistas.map(convertId) }),
+    ...(Array.isArray(vistas) && { seen: vistas.filter(isKnownTopic).map(convertId) }),
   };
 }

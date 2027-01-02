@@ -21,6 +21,10 @@ They live in `docs/js/questions/`, one file per topic. Each row is:
 ['¿Pregunta?', ['Correcta', 'Falsa', 'Falsa', 'Falsa'], 'Dato que se enseña al final.'],
 ```
 
+A fourth item adds a picture, as a path inside `docs/images/`: `'photos/teide.webp'`. Use only freely licensed photos, credit each one in `docs/credits.html`, and check that nothing in the picture gives the answer away. Flags live in `flags.js` and only need the country code.
+
+In `music.js`, `listen('fur-elise', ...)` adds a question to guess by ear, with the clip `docs/audio/fur-elise.mp3`. Clips last 18 seconds at most. Both the work and the recording must be free to publish, so there are no commercial songs: music services do not allow their previews in a public game. Credit each clip in `docs/credits.html`.
+
 Keep at least 10 per topic and level, and add new ones at the end of their list: saved ids depend on the position.
 
 ## Development
@@ -36,5 +40,7 @@ npm test
 ```
 
 All code, file names, comments and docs are in English. Only the text players see is in Spanish.
+
+Photos and recordings: Wikimedia Commons, credited in `docs/credits.html`. Flags: flag-icons (MIT).
 
 Fonts: Sansita and Asap, by Omnibus-Type (SIL Open Font License).

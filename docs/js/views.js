@@ -12,6 +12,20 @@ const LETTERS = ['A', 'B', 'C', 'D'];
 const ROUND_CHOICES = [[4, 'Corta', '4 rondas'], [6, 'Normal', '6 rondas'], [10, 'Larga', '10 rondas']];
 const TIMER_CHOICES = [[0, 'Sin reloj', ''], [60, '60 s', ''], [30, '30 s', '']];
 
+// The description must not give the answer away.
+const IMAGE_ALT = { flags: 'Bandera que hay que reconocer' };
+const DEFAULT_IMAGE_ALT = 'Foto de la pregunta';
+export const imageUrl = (image) => `images/${image}`;
+const picture = ({ topic, image }) =>
+  image ? `<div class="picture"><img src="${imageUrl(image)}" alt="${IMAGE_ALT[topic] ?? DEFAULT_IMAGE_ALT}"></div>` : '';
+
+const PLAY_LABELS = { play: 'Escuchar', stop: 'Parar' };
+export const audioUrl = (audio) => `audio/${audio}`;
+export const playerContent = (action) => `${ICONS[action]}<span>${PLAY_LABELS[action]}</span>`;
+const player = ({ audio }) =>
+  audio ? `<div class="player"><button type="button" data-action="play">${playerContent('play')}</button>
+        <span class="player-track" aria-hidden="true"><i></i></span></div>` : '';
+
 const notches = (level) => {
   const cuts = '<i></i>'.repeat(LEVELS[level].notches);
   return `<span class="notches at-top" aria-hidden="true">${cuts}</span><span class="notches at-bottom" aria-hidden="true">${cuts}</span>`;
@@ -54,6 +68,7 @@ export function home(settings, savedGame) {
       </div>
       <button class="button-gold">Repartir cartas</button>
     </form>
+    <p class="credits-link"><a href="credits.html">Créditos de imágenes y grabaciones</a></p>
   </div>`;
 }
 
@@ -114,7 +129,9 @@ export function question(game) {
     <div class="turn"><p>${escapeHtml(message(game))}</p>${game.seconds && isWaiting ? '<p class="timer" role="timer" aria-live="off"></p>' : ''}</div>
     <article class="playing-card large">${notches(q.level)}
       <div class="topic">${TOPICS[q.topic].artwork}<p>${TOPICS[q.topic].name}<br><small>${LEVELS[q.level].name}</small></p></div>
+      ${picture(q)}
       <h1 tabindex="-1">${escapeHtml(q.text)}</h1>
+      ${player(q)}
       <ol class="options">${game.card.options.map((text, i) => option(game, text, i)).join('')}</ol>
       ${isWaiting ? '' : `<div class="fact"><p>${escapeHtml(q.fact)}</p>
         <button type="button" class="button-gold" data-action="next">${isLastTurn ? 'Ver quién gana' : 'Siguiente turno'}</button></div>`}

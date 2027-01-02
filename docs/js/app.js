@@ -1,4 +1,4 @@
-import { answer, chooseCard, createGame, nextTurn } from './game.js';
+import { answer, chooseCard, createGame, getQuestion, nextTurn } from './game.js';
 import { QUESTIONS } from './questions/index.js';
 import { getSavedGame, load, save } from './storage.js';
 import * as views from './views.js';
@@ -7,6 +7,7 @@ const DEFAULT_SETTINGS = { teamCount: 2, names: Array(6).fill(''), rounds: 6, se
 const MAX_SEEN = Math.floor(QUESTIONS.length * 0.7); // Beyond this the oldest are forgotten and may come up again.
 const WARNING_SECONDS = 10;
 const DOUBLE_TAP_GUARD = 400; // ms. Stops a double tap from answering for the stealing team.
+const CLIP_SECONDS = 18; // Longest clip. Added to the timer so that listening does not use it up.
 const SCREENS = {
   hand: views.hand, question: views.question, steal: views.question, resolved: views.question, final: views.final,
 };
@@ -21,12 +22,14 @@ let timer = null;
 let deadline = 0;
 let lastChange = 0;
 
+const player = new Audio();
+
 function stopTimer() {
   clearInterval(timer);
   timer = null;
 }
 
-function startTimer(duration = game.seconds * 1000) {
+function startTimer(duration) {
   const display = app.querySelector('.timer');
   if (!display) return;
   deadline = Date.now() + duration;
@@ -40,19 +43,54 @@ function startTimer(duration = game.seconds * 1000) {
   tick();
 }
 
+function showPlayer() {
+  const container = app.querySelector('.player');
+  if (!container) return;
+  const isPlaying = !player.paused && !player.ended;
+  container.querySelector('button').innerHTML = views.playerContent(isPlaying ? 'stop' : 'play');
+  container.style.setProperty('--progress', isPlaying && player.duration ? player.currentTime / player.duration : 0);
+}
+
+function stopClip() {
+  player.pause();
+  showPlayer();
+}
+
+/** Browsers may refuse to play without a tap; the button is still there. */
+function playClip() {
+  const url = views.audioUrl(getQuestion(game.card.id).audio);
+  if (player.getAttribute('src') !== url) player.src = url;
+  player.currentTime = 0;
+  player.play().catch((error) => {
+    if (error.name !== 'AbortError') console.warn('Could not play the clip', error);
+    showPlayer();
+  });
+}
+
 function focusTitle() {
   app.querySelector('h1')?.focus({ preventScroll: true });
 }
 
 function renderHome() {
   stopTimer();
+  stopClip();
   app.innerHTML = views.home(settings, getSavedGame(load()));
   window.scrollTo(0, 0);
 }
 
+/** Loads pictures and clips while the team picks a card, so they do not eat into the timer. */
+function preloadMedia() {
+  game.hand.map(getQuestion).forEach(({ image, audio }) => {
+    if (image) new Image().src = views.imageUrl(image);
+    if (audio) new Audio(views.audioUrl(audio)).preload = 'auto';
+  });
+}
+
 function renderGame() {
   stopTimer();
+  stopClip();
   app.innerHTML = SCREENS[game.phase](game);
+  if (game.phase === 'hand') preloadMedia();
   if (game.phase === 'hand' || game.phase === 'final') {
     window.scrollTo(0, 0);
     focusTitle();
@@ -66,7 +104,9 @@ function renderGame() {
     return;
   }
   focusTitle();
-  startTimer();
+  const isListening = game.phase === 'question' && getQuestion(game.card.id).audio;
+  startTimer((game.seconds + (isListening ? CLIP_SECONDS : 0)) * 1000);
+  if (isListening) playClip();
 }
 
 function advance(nextGame) {
@@ -107,6 +147,7 @@ function confirmLeave() {
   const remaining = deadline - Date.now();
   const wasTiming = timer !== null;
   stopTimer();
+  stopClip();
   leaveDialog.returnValue = '';
   leaveDialog.addEventListener('close', () => {
     if (leaveDialog.returnValue !== 'leave') {
@@ -130,6 +171,7 @@ const ACTIONS = {
     if (performance.now() - lastChange < DOUBLE_TAP_GUARD) return;
     advance(answer(game, Number(button.dataset.index)));
   },
+  play: () => (player.paused ? playClip() : stopClip()),
   next: () => advance(nextTurn(game)),
   rematch: startGame,
   home: leaveGame,
@@ -140,6 +182,8 @@ const ACTIONS = {
     else renderHome();
   },
 };
+
+['play', 'pause', 'ended', 'timeupdate'].forEach((type) => player.addEventListener(type, showPlayer));
 
 app.addEventListener('click', (event) => {
   const button = event.target.closest('[data-action]');

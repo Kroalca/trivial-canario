@@ -28,7 +28,7 @@ test('converts settings and seen questions saved by the first release', () => {
   const { settings, seen } = convertLegacyData({ ajustes, vistas, partida: { fase: 'mano' } });
 
   assert.deepEqual(settings, { teamCount: 3, names: ajustes.nombres, rounds: 10, seconds: 30 });
-  assert.equal(new Set(seen).size, 21);
+  assert.equal(new Set(seen).size, 18); // The old film, TV and music topic no longer exists.
   assert.ok(seen.every(getQuestion));
   assert.deepEqual(convertLegacyData({}), {});
 });

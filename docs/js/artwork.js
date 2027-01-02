@@ -44,6 +44,31 @@ const timple = frame(`
     <path d="M51 99h18"/>
   </g>`);
 
+const clapperboard = frame(`
+  <path ${WHITE} d="M14 52h92v56H14z"/>
+  <path ${YELLOW} d="M14 36h92v16H14z"/>
+  <path fill="var(--ink)" d="M26 36h14l-10 16H16zM54 36h14L58 52H44zM82 36h14L86 52H72z"/>
+  <path ${RED} d="M12 30L99 7l4 15-87 23z"/>
+  <path ${WHITE} d="M28 26l15-4 11 12-15 4zM57 18l15-4 11 12-15 4z"/>
+  <path d="M14 70h92M44 52v18M76 52v18"/>
+  <path ${BLUE} d="M50 78l22 11-22 11z"/>
+  <path ${GREEN} d="M24 80h14v18H24z"/>`);
+
+const globe = frame(`
+  <circle ${BLUE} cx="56" cy="52" r="36"/>
+  <path ${GREEN} d="M30 28c8-8 20-11 28-10l4 9-9 7 2 9-12 5-5 10-15-6c-1-9 1-17 7-24zM66 46l14-5 11 8c1 12-4 22-12 29l-9-4-2-11-7-6z"/>
+  <path d="M84 12c26 20 24 62-6 80-16 9-34 8-47 0"/>
+  <path ${RED} d="M88 6l5 8-9 5-4-8zM24 88l9 2-3 9-8-4z"/>
+  <path d="M58 97v11"/><path ${YELLOW} d="M36 114c0-9 44-9 44 0z"/>`);
+
+const temple = frame(`
+  <path ${RED} d="M60 12l50 28H10z"/>
+  <circle ${YELLOW} cx="60" cy="30" r="5"/>
+  <path ${YELLOW} d="M14 40h92v10H14z"/>
+  <path ${WHITE} d="M22 50h14v44H22zM53 50h14v44H53zM84 50h14v44H84z"/>
+  <path d="M29 56v32M60 56v32M91 56v32"/>
+  <path ${BLUE} d="M16 94h88v9H16z"/><path ${GREEN} d="M8 103h104v9H8z"/>`);
+
 const observatory = frame(`
   <path ${WHITE} d="M20 76c0-54 80-54 80 0z"/>
   <path ${BLUE} d="M52 76V38c4-3 20-3 24 2v36z"/>
@@ -72,17 +97,34 @@ const gamepad = frame(`
   <circle ${BLUE} cx="76" cy="58" r="5"/><circle ${WHITE} cx="86" cy="68" r="5"/>
   <path d="M55 52h10"/>`);
 
+const flag = frame(`
+  <path ${YELLOW} d="M30 22c14-9 26-9 38 0s24 9 38 0v20c-14 9-26 9-38 0s-24-9-38 0z"/>
+  <path ${RED} d="M30 42c14-9 26-9 38 0s24 9 38 0v20c-14 9-26 9-38 0s-24-9-38 0z"/>
+  <path ${GREEN} d="M30 62c14-9 26-9 38 0s24 9 38 0v20c-14 9-26 9-38 0s-24-9-38 0z"/>
+  <path ${WHITE} d="M20 16h10v94H20z"/>
+  <circle ${BLUE} cx="25" cy="11" r="7"/>
+  <path d="M10 110h30"/>`);
+
 const icon = (path) =>
   `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
 
-export const ICONS = { right: icon('M4 13l5 5L20 6'), wrong: icon('M6 6l12 12M18 6L6 18') };
+export const ICONS = {
+  right: icon('M4 13l5 5L20 6'),
+  wrong: icon('M6 6l12 12M18 6L6 18'),
+  play: icon('M8 5l11 7-11 7z'),
+  stop: icon('M7 7h10v10H7z'),
+};
 
 export const TOPICS = {
   canaries: { name: 'Canarias', artwork: dragonTree },
   spain: { name: 'España', artwork: castle },
+  'general-culture': { name: 'Cultura general', artwork: globe },
+  history: { name: 'Historia', artwork: temple },
   sports: { name: 'Fútbol y deporte', artwork: ball },
-  entertainment: { name: 'Cine, tele y música', artwork: timple },
+  cinema: { name: 'Cine y series', artwork: clapperboard },
+  music: { name: 'Música', artwork: timple },
   science: { name: 'Ciencia y naturaleza', artwork: observatory },
   customs: { name: 'Comida y costumbres', artwork: bananas },
   videogames: { name: 'Videojuegos y anime', artwork: gamepad },
+  flags: { name: 'Banderas', artwork: flag },
 };

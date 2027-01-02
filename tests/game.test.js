@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../docs/js/questions/index.js';
 import {
   answer, answeringTeam, chooseCard, createGame, getQuestion, isLastRound,
@@ -13,15 +14,39 @@ const rightIndex = (game) => game.card.options.indexOf(getQuestion(game.card.id)
 const wrongIndex = (game) =>
   game.card.options.findIndex((o, i) => o !== getQuestion(game.card.id).correct && i !== game.card.discarded);
 
-test('the bank has 7 topics with at least 10 well-formed, unique questions per level', () => {
-  assert.equal(new Set(QUESTIONS.map((q) => q.text)).size, QUESTIONS.length);
+test('the bank has 11 topics with at least 10 well-formed, unique questions per level', () => {
+  assert.equal(new Set(QUESTIONS.map((q) => `${q.text}${q.image}${q.audio}`)).size, QUESTIONS.length);
   for (const q of QUESTIONS) {
     assert.equal(new Set([q.correct, ...q.wrong]).size, 4, q.text);
     assert.ok(q.fact.length > 0, q.text);
   }
   const groups = Map.groupBy(QUESTIONS, (q) => `${q.topic}-${q.level}`);
-  assert.equal(groups.size, 21);
+  assert.equal(groups.size, 33);
   for (const group of groups.values()) assert.ok(group.length >= 10);
+});
+
+test('every topic has picture questions, and every picture exists and is credited', () => {
+  const images = new URL('../docs/images/', import.meta.url);
+  const credits = readFileSync(new URL('../docs/credits.html', import.meta.url), 'utf8');
+  const withPicture = QUESTIONS.filter((q) => q.image);
+  assert.equal(new Set(withPicture.map((q) => q.topic)).size, 11);
+  for (const { image } of withPicture) assert.ok(existsSync(new URL(image, images)), image);
+  for (const photo of readdirSync(new URL('photos/', images))) {
+    assert.ok(withPicture.some((q) => q.image === `photos/${photo}`), `unused ${photo}`);
+    assert.ok(credits.includes(`data-file="${photo}"`), `uncredited ${photo}`);
+  }
+});
+
+test('music has listening questions at every level, and every clip exists and is credited', () => {
+  const clips = new URL('../docs/audio/', import.meta.url);
+  const credits = readFileSync(new URL('../docs/credits.html', import.meta.url), 'utf8');
+  const withAudio = QUESTIONS.filter((q) => q.audio);
+  assert.deepEqual([...new Set(withAudio.map((q) => `${q.topic}-${q.level}`))], ['music-easy', 'music-medium', 'music-hard']);
+  for (const { audio } of withAudio) assert.ok(existsSync(new URL(audio, clips)), audio);
+  for (const clip of readdirSync(clips)) {
+    assert.ok(withAudio.some((q) => q.audio === clip), `unused ${clip}`);
+    assert.ok(credits.includes(`data-file="${clip}"`), `uncredited ${clip}`);
+  }
 });
 
 test('deals one card per level, each from a different topic', () => {
