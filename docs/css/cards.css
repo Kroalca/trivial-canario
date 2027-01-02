@@ -31,9 +31,9 @@
   --tilt: calc((var(--i) - var(--center)) * 3.1deg);
   --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .12rem);
   flex: 0 0 auto;
-  width: clamp(4.4rem, 8.6vw, 7.8rem);
+  width: clamp(4.1rem, 8.2vw, 6.5rem);
   aspect-ratio: 5 / 7.4;
-  margin-inline: calc(clamp(4.4rem, 8.6vw, 7.8rem) * -.05);
+  margin-inline: calc(clamp(4.1rem, 8.2vw, 6.5rem) * -.05);
   gap: .6rem;
   transform: translateY(var(--drop)) rotate(var(--tilt));
   animation: fan-out .9s var(--ease-out) backwards;
@@ -73,7 +73,7 @@
   .notches.at-bottom { bottom: calc(.4rem - 2px); }
   .notches i { width: .5rem; }
   .fan { padding-block: .5rem 1.5rem; }
-  .fan .playing-card { --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .06rem); width: 3.75rem; margin-inline: -1rem; border-radius: .7rem; }
+  .fan .playing-card { --drop: calc((var(--i) - var(--center)) * (var(--i) - var(--center)) * .06rem); width: 3.75rem; margin-inline: -1.16rem; border-radius: .7rem; }
   .fan .playing-card > span:last-child { display: none; }
   .card .playing-card { aspect-ratio: 5 / 9.2; padding-bottom: 1.25rem; }
   .card .artwork { margin-top: 1.25rem; }

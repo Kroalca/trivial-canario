@@ -80,6 +80,18 @@ const observatory = frame(`
   <path d="M8 109h104M34 95v6M86 95v6"/>
   <path ${YELLOW} d="M22 10l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM104 20l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>`);
 
+const fish = frame(`
+  <path ${GREEN} d="M18 108c-8-12 6-18-1-32 12 9 4 19 11 32zM96 108c-5-10 6-15 1-27 11 8 4 17 9 27z"/>
+  <path ${RED} d="M46 30c8-16 26-18 38-11-5 5-7 10-6 17zM52 76c0 12 8 18 20 18-3-6-2-13 2-19z"/>
+  <path ${RED} d="M82 52c8-4 15-13 25-17-4 12-4 26 0 38-10-4-17-13-25-17z"/>
+  <path ${YELLOW} d="M10 54c14-34 58-34 78 0-20 34-64 34-78 0z"/>
+  <path ${WHITE} d="M38 31c9 14 9 32 0 46l11 2c9-15 9-35 0-50z"/>
+  <path ${BLUE} d="M64 32c7 13 7 31 0 44l9-6c5-10 5-22 0-32z"/>
+  <circle ${WHITE} cx="25" cy="48" r="5.500"/><circle fill="var(--ink)" stroke="none" cx="25" cy="48" r="2.500"/>
+  <path d="M13 60c5 2 9 1 12-2"/>
+  <circle ${BLUE} cx="14" cy="26" r="5"/><circle ${WHITE} cx="26" cy="14" r="4"/>
+  <path d="M8 108h104"/>`);
+
 const bananas = frame(`
   <path ${YELLOW} d="M50 27c-34 8-50 42-34 68 3 5 10 4 10-2-2-24 10-43 33-55z"/>
   <path ${YELLOW} d="M56 27C34 50 30 82 48 106c4 5 11 2 10-4-5-22 1-44 13-64z"/>
@@ -124,6 +136,7 @@ export const TOPICS = {
   cinema: { name: 'Cine y series', artwork: clapperboard },
   music: { name: 'Música', artwork: timple },
   science: { name: 'Ciencia y naturaleza', artwork: observatory },
+  'marine-life': { name: 'Fauna marina', artwork: fish },
   customs: { name: 'Comida y costumbres', artwork: bananas },
   videogames: { name: 'Videojuegos y anime', artwork: gamepad },
   flags: { name: 'Banderas', artwork: flag },

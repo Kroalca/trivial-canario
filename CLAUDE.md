@@ -29,7 +29,7 @@ Talk to the user in Spanish. Code, file names, comments and docs are in English;
 6. Make sure only one option is right, and that neither the question nor another option gives it away. For flags, never offer two that look the same (Chad and Romania, Indonesia and Monaco).
 7. Run `npm test`. It checks the number of topics and the minimum per level, and that every photo and clip is both used and credited.
 
-Adding a topic also touches `questions/index.js`, the name and drawing in `artwork.js`, the counts in `tests/game.test.js`, the description in `index.html`, and the card fan in `cards.css` and `screens.css`, which is sized for 11 cards. Check the fan at 375, 820 and 1280 px once its opening animation has finished.
+Adding a topic also touches `questions/index.js`, the name and drawing in `artwork.js`, the counts in `tests/game.test.js`, the description in `index.html`, and the card fan in `cards.css` and `screens.css`, which is sized for 12 cards. Check the fan at 375, 820 and 1280 px once its opening animation has finished.
 
 ## Pictures and flags
 

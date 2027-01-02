@@ -6,12 +6,14 @@ import music from './music.js';
 import history from './history.js';
 import generalCulture from './general-culture.js';
 import science from './science.js';
+import marineLife from './marine-life.js';
 import customs from './customs.js';
 import videogames from './videogames.js';
 import flags from './flags.js';
 
 const TOPICS = {
-  canaries, spain, 'general-culture': generalCulture, history, sports, cinema, music, science, customs, videogames, flags,
+  canaries, spain, 'general-culture': generalCulture, history, sports, cinema, music, science,
+  'marine-life': marineLife, customs, videogames, flags,
 };
 
 /** The optional last item of a row is a picture, or a sound when it is an .mp3. */

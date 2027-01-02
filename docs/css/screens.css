@@ -122,6 +122,6 @@
   .question h1 { margin-block: .8rem 1.1rem; }
   .picture { height: clamp(8rem, 22vh, 14rem); margin-top: .8rem; }
   .topic .artwork { width: 3.25rem; }
-  .final .fan .playing-card { width: 3.75rem; margin-inline: -1rem; }
+  .final .fan .playing-card { width: 3.75rem; margin-inline: -1.16rem; }
   .fact { flex-direction: column; align-items: stretch; gap: 1rem; margin-top: 1rem; }
 }
